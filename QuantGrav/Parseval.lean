@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# Sums over intermediate states (Proposition 3.5)
+# Sums over intermediate states (Proposition 10.3)
 
 For an orthonormal family the series `∑ ‖⟪x, vᵢ⟫‖ ‖⟪vᵢ, y⟫‖` converges and is at most `‖x‖ ‖y‖`
 (Bessel and Cauchy-Schwarz), and for a Hilbert basis `∑ ⟪φ, A bᵢ⟫ ⟪bᵢ, B ψ⟫ = ⟪φ, A B ψ⟫`. These are

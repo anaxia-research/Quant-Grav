@@ -1,4 +1,4 @@
-"""Uniform count and symplectic gap of the linearized clock (Section 8 of the paper, Theorem D).
+"""Uniform count and symplectic gap of the linearized clock (Section 8 of the paper, Theorem B).
 
 Part 1 (exact integers). c(N, B) = #{n in N^N : sum_k (2 n_k + 1) <= B}. We check
 sum_{N <= B} c(N, B) = F_{B+2} (compositions into odd parts), c(N, B) <= F_{B+2} - 1 for N >= 1,

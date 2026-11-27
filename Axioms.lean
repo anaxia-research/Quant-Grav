@@ -86,3 +86,11 @@ elab "#check_quant_grav_axioms" : command => do
 #print axioms QuantGrav.tendsto_corner
 #print axioms QuantGrav.corner_shift_ibp
 #print axioms QuantGrav.sigma_add_swap
+#print axioms QuantGrav.zeta_norm_value
+#print axioms QuantGrav.volterra_square
+#print axioms QuantGrav.transport_energy
+#print axioms QuantGrav.skew_boundary
+#print axioms QuantGrav.cut_conservation
+#print axioms QuantGrav.resolvent_orthogonality
+#print axioms QuantGrav.corner_boundary_ibp
+#print axioms QuantGrav.clock_self_pairing

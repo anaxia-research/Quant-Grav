@@ -1,4 +1,4 @@
-260 theorems in the QuantGrav namespace checked: each depends at most on propext, Classical.choice and Quot.sound.
+285 theorems in the QuantGrav namespace checked: each depends at most on propext, Classical.choice and Quot.sound.
 'QuantGrav.zeroPoint_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.zeroPoint_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.zeroPoint_card' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -49,3 +49,11 @@
 'QuantGrav.tendsto_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.corner_shift_ibp' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.sigma_add_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.zeta_norm_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.volterra_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.transport_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.skew_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.cut_conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.resolvent_orthogonality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.corner_boundary_ibp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.clock_self_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]

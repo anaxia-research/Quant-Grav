@@ -1,4 +1,4 @@
-217 theorems in the QuantGrav namespace checked: each depends at most on propext, Classical.choice and Quot.sound.
+260 theorems in the QuantGrav namespace checked: each depends at most on propext, Classical.choice and Quot.sound.
 'QuantGrav.zeroPoint_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.zeroPoint_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.zeroPoint_card' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -42,3 +42,10 @@
 'QuantGrav.not_summable_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.complexStructure_eq_of_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.le_card_antidiagonalTuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.fourier_pairing_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.volterra_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.W_sq_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.model_ratio_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.tendsto_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.corner_shift_ibp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.sigma_add_swap' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -10,6 +10,9 @@ sigma(X1, X2) = (1/2) int v^2 (X1_tau X2 - X1 X2_tau) dtau, v = 1 - exp(-tau).
 In the span F_M of sin(j pi (tau - tau_eps) / T), j = 1..M (M = 30, 60, 90), the smallest symplectic eigenvalue
 nu_1(F_M) decreases to the gap nu_* as M grows. We print T nu_1(F_M) together with the bounds
 pi eps / v0^2 <= T nu_* <= 2 pi v0 / eps^2 of Lemma 8.3, T = log((1 - eps)/(1 - v0)).
+Part 3 (Theorem 9.7). T nu_* tends to 2 pi as v0 -> 1, slowly: for eps = 0.1 we print T nu_1(F_M)
+for T = 6, ..., 30 with M = 25 T (and M = 35 T for T <= 15 as a convergence check), computed with
+T as input (v0 = 1 - (1 - eps) exp(-T)).
 Usage: python3 -I arealaw.py [--fig OUTDIR]
 """
 import sys
@@ -58,6 +61,27 @@ def gap(eps, v0, M, nq=1500):
     return T, 1.0 / mu.max()
 
 
+def gap_T(eps, T, M, nq):
+    """Smallest symplectic eigenvalue in F_M, with T = log((1 - eps)/(1 - v0)) as input."""
+    t0 = -math.log(1 - eps)
+    x, w = np.polynomial.legendre.leggauss(nq)
+    tau = t0 + (x + 1) * T / 2
+    w = w * T / 2
+    v = -np.expm1(-tau)
+    j = np.arange(1, M + 1)[:, None]
+    arg = j * math.pi * (tau[None, :] - t0) / T
+    f = np.sin(arg)
+    df = (j * math.pi / T) * np.cos(arg)
+    Q = (df * (v * w)) @ df.T
+    A = (df * (v ** 2 * w)) @ f.T
+    S = 0.5 * (A - A.T)
+    L = np.linalg.cholesky(Q)
+    Li = np.linalg.inv(L)
+    K = Li @ S @ Li.T
+    mu = np.abs(np.linalg.eigvals(K).imag)
+    return 1.0 / mu.max()
+
+
 def main():
     out = sys.argv[sys.argv.index('--fig') + 1] if '--fig' in sys.argv else None
     Bmax = 40
@@ -102,6 +126,20 @@ def main():
                   f' {lo:7.4f} {hi:7.1f}')
             assert vals[2] <= vals[1] + 1e-9 <= vals[0] + 2e-9
             assert lo <= vals[2] <= hi
+    print(f'2 pi = {2 * math.pi:.5f}')
+
+    print('\nPart 3: approach of T nu_* to 2 pi (Theorem 9.7), eps = 0.1')
+    print('    T     M=25T        M=35T')
+    for T in (6, 8, 10, 12, 15, 20, 30):
+        M1 = 25 * T
+        a1 = T * gap_T(0.1, T, M1, 12 * M1)
+        if T <= 15:
+            M2 = 35 * T
+            a2 = T * gap_T(0.1, T, M2, 12 * M2)
+            print(f'{T:5d} {a1:10.5f} {a2:12.5f}')
+            assert abs(a1 - a2) < 1e-3
+        else:
+            print(f'{T:5d} {a1:10.5f}')
     print(f'2 pi = {2 * math.pi:.5f}')
 
     if out:

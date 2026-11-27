@@ -79,3 +79,10 @@ elab "#check_quant_grav_axioms" : command => do
 #print axioms QuantGrav.not_summable_copies
 #print axioms QuantGrav.complexStructure_eq_of_commute
 #print axioms QuantGrav.le_card_antidiagonalTuple
+#print axioms QuantGrav.fourier_pairing_le
+#print axioms QuantGrav.volterra_exp
+#print axioms QuantGrav.W_sq_integral
+#print axioms QuantGrav.model_ratio_sum
+#print axioms QuantGrav.tendsto_corner
+#print axioms QuantGrav.corner_shift_ibp
+#print axioms QuantGrav.sigma_add_swap

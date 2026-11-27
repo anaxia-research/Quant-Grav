@@ -1,4 +1,4 @@
-410 theorems in the QuantGrav namespace checked: each depends at most on propext, Classical.choice and Quot.sound.
+471 theorems in the QuantGrav namespace checked: each depends at most on propext, Classical.choice and Quot.sound.
 'QuantGrav.zeroPoint_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.zeroPoint_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.zeroPoint_card' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -84,3 +84,13 @@
 'QuantGrav.preimage_vector_field' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.resolvent_gap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.tendsto_gap_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.null_line_condition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.huygens_null_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.cone_flux_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.douglas_tail_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.fourier_cs_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.hardy_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.neg_log_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.sin_sq_le_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.clock_variance_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.weyl_overlap_tendsto_one' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,27 @@
+Part 1. Scalar multipoles: regularity, radial equation, exact identities
+  l=0  c=-1  psi=O(r^(l+1)): True  radial equation residual: 0
+  l=1  c=+1  psi=O(r^(l+1)): True  radial equation residual: 0
+  l=2  c=-1  psi=O(r^(l+1)): True  radial equation residual: 0
+  l=3  c=+1  psi=O(r^(l+1)): True  radial equation residual: 0
+  l=4  c=-1  psi=O(r^(l+1)): True  radial equation residual: 0
+  l=0  dim 6  sigma_q = -sigma_p exactly: True   mu_q = mu_p exactly: True
+  l=1  dim 6  sigma_q = -sigma_p exactly: True   mu_q = mu_p exactly: True
+  l=2  dim 6  sigma_q = -sigma_p exactly: True   mu_q = mu_p exactly: True
+  l=3  dim 6  sigma_q = -sigma_p exactly: True   mu_q = mu_p exactly: True
+  l=4  dim 6  sigma_q = -sigma_p exactly: True   mu_q = mu_p exactly: True
+  l=5  dim 6  sigma_q = -sigma_p exactly: True   mu_q = mu_p exactly: True
+  l=6  dim 6  sigma_q = -sigma_p exactly: True   mu_q = mu_p exactly: True
+  l=7  dim 6  sigma_q = -sigma_p exactly: True   mu_q = mu_p exactly: True
+  l=8  dim 6  sigma_q = -sigma_p exactly: True   mu_q = mu_p exactly: True
+Part 2. Compactly supported data on the cone of p (bump in (0.3,0.7)); mu_q/mu_p versus grid size M
+  l=1  M=200: 0.9998329  M=400: 0.9999167  M=800: 0.9999584  M=1600: 0.9999792
+  l=2  M=200: 0.9994425  M=400: 0.9997217  M=800: 0.9998608  M=1600: 0.9999303
+  l=3  M=200: 0.9988396  M=400: 0.9994204  M=800: 0.9997097  M=1600: 0.9998546
+Part 3. s-wave: vacuum covariance versus the affine form on the cone of p
+  mu_M = 5.306869e+00   (1/pi) 4 pi D(Y_p) = 5.307595e+00   ratio 0.99986
+Part 4. Teukolsky l=2 even parity waves (linearized gravity)
+  linearized Ricci of the outgoing wave at a test point: max 9.7e-14
+  linearized Ricci of the ingoing wave at a test point: max 1.6e-13
+  x_p(1)=x_p'(1)=0, S-glued x_q: dim 5, sigma_q = -sigma_p exactly: True, mu_q = mu_p exactly: False, mu_q/mu_p: 0.9704 0.9485 0.9338
+  x_p(1)=x_p'(1)=0 and x_q^reg(1)=0: dim 4, sigma_q = -sigma_p exactly: True, mu_q = mu_p exactly: True, mu_q/mu_p: 1.0000 1.0000 1.0000
+  x_p(1)=0 and x_q^reg(1)=0 (shear at S allowed): dim 5, sigma_q = -sigma_p exactly: True, mu_q = mu_p exactly: False, mu_q/mu_p: 1.0000 0.9736 0.9557

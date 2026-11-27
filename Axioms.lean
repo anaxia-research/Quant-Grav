@@ -121,3 +121,13 @@ elab "#check_quant_grav_axioms" : command => do
 #print axioms QuantGrav.preimage_vector_field
 #print axioms QuantGrav.resolvent_gap_bound
 #print axioms QuantGrav.tendsto_gap_error
+#print axioms QuantGrav.null_line_condition
+#print axioms QuantGrav.huygens_null_radius
+#print axioms QuantGrav.cone_flux_density
+#print axioms QuantGrav.douglas_tail_integral
+#print axioms QuantGrav.fourier_cs_bound
+#print axioms QuantGrav.hardy_window
+#print axioms QuantGrav.neg_log_le
+#print axioms QuantGrav.sin_sq_le_sq
+#print axioms QuantGrav.clock_variance_tendsto
+#print axioms QuantGrav.weyl_overlap_tendsto_one

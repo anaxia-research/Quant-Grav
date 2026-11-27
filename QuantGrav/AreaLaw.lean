@@ -2,7 +2,7 @@ import Mathlib
 import QuantGrav.Count
 
 /-!
-# The uniform count of Theorem D (Section 8 of the paper)
+# The uniform count of Theorem B (Section 8 of the paper)
 
 At a finite resolution `F` of the polarized radiation the linearized clock is a sum of `N`
 oscillators with symplectic eigenvalues `ν_k ≥ ν_*`, where `ν_* > 0` is the symplectic gap of the

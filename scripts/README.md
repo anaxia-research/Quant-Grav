@@ -1,7 +1,7 @@
 # Numerical scripts
 
 Scripts behind the figures and numerical checks of the paper
-"Quantization of Gravity: Has Gravity Been Finally Quantized?".
+"Quantization of the Polarized Null Sector of Four-Dimensional Gravity".
 Requirements: Python 3 with mpmath, numpy and matplotlib (tested with Python 3.13,
 mpmath 1.3.0, numpy 2.5.3, matplotlib 3.11.2). Each script runs in under a minute on one core, except `arealaw.py` (about three minutes, mostly Part 3).
 

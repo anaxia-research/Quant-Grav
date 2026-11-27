@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# Arithmetic checks of constants (Remark 3.6, Theorem 7.2)
+# Arithmetic checks of constants (Remark 10.4, Theorem 7.2)
 
 * Chandrasekaran's ratio `q = 257/302` gives `q/(1-q) = 257/45` and `q/(2(1-q)) - 1/2 = 106/45`,
   and `2 · 106/45 = 212/45 = C_local` (Sen's mixed ensemble).

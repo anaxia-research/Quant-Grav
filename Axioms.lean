@@ -1,0 +1,65 @@
+import QuantGrav
+import Lean
+
+/-!
+# Axiom check
+
+`lake env lean Axioms.lean` checks every theorem whose name lies in the `QuantGrav` namespace,
+including private and auxiliary ones. It fails if any of them depends on an axiom other than
+`propext`, `Classical.choice` and `Quot.sound`; this also excludes `sorryAx` and
+`Lean.ofReduceBool`. It then prints the axioms of the main results individually.
+-/
+
+open Lean Elab Command
+
+/-- Collect every theorem in the `QuantGrav` namespace and check its axioms. -/
+elab "#check_quant_grav_axioms" : command => do
+  let env ← getEnv
+  let standard : Array Name := #[``propext, ``Classical.choice, ``Quot.sound]
+  let names := env.constants.fold (init := (#[] : Array Name)) fun acc n info =>
+    match info with
+    | .thmInfo _ => if (`QuantGrav).isPrefixOf (privateToUserName n) then acc.push n else acc
+    | _ => acc
+  if names.isEmpty then
+    throwError "no theorem in the QuantGrav namespace"
+  let mut bad : Array MessageData := #[]
+  for n in names do
+    let axs ← collectAxioms n
+    let extra := axs.filter (fun a => !standard.contains a)
+    unless extra.isEmpty do
+      bad := bad.push m!"{n}: {extra}"
+  unless bad.isEmpty do
+    throwError m!"theorems with non-standard axioms:\n{MessageData.joinSep bad.toList "\n"}"
+  logInfo m!"{names.size} theorems in the QuantGrav namespace checked: each depends at most on propext, Classical.choice and Quot.sound."
+
+#check_quant_grav_axioms
+
+/-! ## Main results -/
+
+#print axioms QuantGrav.zeroPoint_pair
+#print axioms QuantGrav.zeroPoint_sum
+#print axioms QuantGrav.zeroPoint_card
+#print axioms QuantGrav.zeroPoint_quadratic
+#print axioms QuantGrav.exists_eigenvector_of_invariant
+#print axioms QuantGrav.range_eq_bot_or_not_finiteDimensional
+#print axioms QuantGrav.invariant_eq_bot_or_not_finiteDimensional
+#print axioms QuantGrav.summable_and_tsum_le
+#print axioms QuantGrav.tsum_inner_comp
+#print axioms QuantGrav.clock_lower_bound
+#print axioms QuantGrav.polar_mul_polar_neg
+#print axioms QuantGrav.det_polar
+#print axioms QuantGrav.trace_smul_mul_smul
+#print axioms QuantGrav.darboux_pointwise
+#print axioms QuantGrav.ibp_vsq
+#print axioms QuantGrav.kernel_trivial
+#print axioms QuantGrav.chiral_chain
+#print axioms QuantGrav.norm_pairAmp_le
+#print axioms QuantGrav.re_pairAmp
+#print axioms QuantGrav.log_le_partial
+#print axioms QuantGrav.quotient_tendsto_atTop
+#print axioms QuantGrav.ch_log_coeff
+#print axioms QuantGrav.boost_ratio
+#print axioms QuantGrav.oscillator_count_finite
+#print axioms QuantGrav.oscillator_count_empty
+#print axioms QuantGrav.jt_orthonormal
+#print axioms QuantGrav.coherent_weyl_error

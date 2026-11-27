@@ -1,0 +1,22 @@
+# Numerical scripts
+
+Scripts behind the figures and numerical checks of the paper
+"Quantization of Gravity: Has Gravity Been Finally Quantized?".
+Requirements: Python 3 with mpmath, numpy and matplotlib (tested with Python 3.13,
+mpmath 1.3.0, numpy 2.5.3, matplotlib 3.11.2). Each script runs in under a minute on one core.
+
+| Script | Paper | What it does | Log |
+|---|---|---|---|
+| `amplitude.py` | Theorem 7.2, Figure 3 | evaluates the pair amplitude A(s) = Li2(exp(-2i/s))/(2 s^2) to 40 digits; checks the partial sums, the exact real part pi^2/(12 s^2) - pi/(2 s^3) + 1/(2 s^4) for s >= 1/pi, the Clausen form of the imaginary part and its s^-3 log s term (the remainder times s^5 tends to 1/18); prints H_N - log N | `logs/amplitude.log` |
+| `zeropoint.py` | Proposition 6.10, Figure 2 | computes, by quadrature, the oscillator lower bound for n radial canonical pairs of the shear field and compares S_n / n^2 with the predicted constant | `logs/zeropoint.log` |
+| `diamond.py` | Figure 1 | draws the capped causal diamond and a polarized shear profile with its focusing integral | none |
+
+Usage (from this directory):
+
+```
+python3 -I amplitude.py --fig OUTDIR
+python3 -I zeropoint.py --fig OUTDIR
+python3 -I diamond.py OUTDIR
+```
+
+The logs in `logs/` were produced by these commands.

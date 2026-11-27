@@ -1,0 +1,12 @@
+Zero-point growth, radial construction, eps = 0.10, L = 2.302585
+predicted limit of S_n / n^2: 75.399525
+n, S_n = sum_j b_j, S_n/n^2, max |h(end)| (compact support check)
+   1         25.2682   25.268191  6.82e-17
+   2        223.3039   55.825982  8.26e-16
+   4       1116.6619   69.791371  1.57e-15
+   8       4732.5513   73.946113  9.98e-16
+  16      19208.4484   75.033002  1.80e-15
+  32      77115.2458   75.307857  1.41e-15
+  64     308743.2459   75.376769  1.82e-15
+ 128    1235255.4492   75.394009  1.54e-15
+angular construction with the radial pair on (-L/2, 0): per patch bound 20.300357 (times n w_0)

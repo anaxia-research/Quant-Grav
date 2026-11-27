@@ -1,0 +1,22 @@
+Graviton pair amplitude: checks of Theorem 7.2
+s, |A_N - A| (N=20000), |Re A - closed form|, |Im A + Cl2(2/s)/(2s^2)|, s^5*|Im A + (1+log(s/2))/s^3|
+  0.5000  2.749e-09  6.888e-41  0.000e+00  0.061065
+  0.3183  2.467e-04  5.510e-40  1.078e-41  0.084895
+  1.0000  7.427e-10  8.610e-42  0.000e+00  0.056720
+  2.0000  3.259e-10  2.152e-42  0.000e+00  0.055837
+  5.0000  1.258e-10  3.587e-43  0.000e+00  0.055600
+ 10.0000  6.260e-11  0.000e+00  0.000e+00  0.055567
+ 50.0000  1.250e-11  0.000e+00  7.006e-46  0.055556
+100.0000  6.250e-12  0.000e+00  0.000e+00  0.055556
+1000.0000  6.234e-13  0.000e+00  5.132e-49  0.055556
+max |Re A - closed form| over s >= 1/pi: 5.510e-40
+max |Im A + Cl2/(2s^2)|: 1.078e-41
+limit of s^5*|Im A + (1+log(s/2))/s^3| should be 1/18 = 0.055556 (Clausen series term theta^3/72)
+
+Naive t^3 coefficient: H_N = sum_{k<=N} 1/k versus log N
+N=      10  H_N=2.928968  H_N - log N = 0.626383  (Euler gamma 0.577216)
+N=     100  H_N=5.187378  H_N - log N = 0.582207  (Euler gamma 0.577216)
+N=    1000  H_N=7.485471  H_N - log N = 0.577716  (Euler gamma 0.577216)
+N=   10000  H_N=9.787606  H_N - log N = 0.577266  (Euler gamma 0.577216)
+N=  100000  H_N=12.090146  H_N - log N = 0.577221  (Euler gamma 0.577216)
+N= 1000000  H_N=14.392727  H_N - log N = 0.577216  (Euler gamma 0.577216)

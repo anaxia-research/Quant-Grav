@@ -63,3 +63,12 @@ elab "#check_quant_grav_axioms" : command => do
 #print axioms QuantGrav.oscillator_count_empty
 #print axioms QuantGrav.jt_orthonormal
 #print axioms QuantGrav.coherent_weyl_error
+#print axioms QuantGrav.sum_oddCount
+#print axioms QuantGrav.oddCount_le_fib
+#print axioms QuantGrav.exists_oddCount_ge_pos
+#print axioms QuantGrav.fib_succ_le_goldenRatio_pow
+#print axioms QuantGrav.goldenRatio_pow_le_fib
+#print axioms QuantGrav.oscillator_count_le_fib
+#print axioms QuantGrav.oscillator_count_const
+#print axioms QuantGrav.gap_lower
+#print axioms QuantGrav.round_corner_budget

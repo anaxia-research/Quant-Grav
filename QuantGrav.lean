@@ -10,3 +10,4 @@ import QuantGrav.Weyl
 import QuantGrav.Count
 import QuantGrav.Criterion
 import QuantGrav.AreaLaw
+import QuantGrav.ClockVacuum

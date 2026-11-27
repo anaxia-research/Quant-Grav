@@ -72,3 +72,10 @@ elab "#check_quant_grav_axioms" : command => do
 #print axioms QuantGrav.oscillator_count_const
 #print axioms QuantGrav.gap_lower
 #print axioms QuantGrav.round_corner_budget
+#print axioms QuantGrav.polar_on_eigenspace
+#print axioms QuantGrav.rotation_mul
+#print axioms QuantGrav.normalOrdered_gap
+#print axioms QuantGrav.coherent_number_sum
+#print axioms QuantGrav.not_summable_copies
+#print axioms QuantGrav.complexStructure_eq_of_commute
+#print axioms QuantGrav.le_card_antidiagonalTuple

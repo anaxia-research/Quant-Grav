@@ -19,3 +19,8 @@ Part 4 (limit of the clock vacua versus the half line chiral vacuum, F = bump on
   v0 = 0.99999  T = 10.820  mu_1^{v0}(F,F) = 1.834251e-04  c_1(F) = 2.280519e-03
   profile: c_1(F) = 2.280903e-03  int g^2 dt = 2.280845e-03  int g dt = 1.1e-07
   half line chiral vacuum: (1/pi) int |g^(k)|^2/|k| dk = 1.835336e-04
+Part 5 (horizon profile at all clock times versus the Killing energy, Theorem 9.24)
+  ||xi||^2 = 2 E_K = 4.169717   int_R l^2 dt = 4.169999   relative difference 6.8e-05
+  int_{t<0} l^2 dt = 1.643554   2 (E_K - c_1(X_0)) = 1.644352
+  int_{t>0} l^2 dt = 2.526444   2 c_1(X_0) = ||N xi||^2 = 2.525365
+  max |l(t)| for 2t < -R_1 - 0.2: 1.5e-21

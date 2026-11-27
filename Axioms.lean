@@ -102,3 +102,11 @@ elab "#check_quant_grav_axioms" : command => do
 #print axioms QuantGrav.susy_square
 #print axioms QuantGrav.horizon_surface_gravity
 #print axioms QuantGrav.corner_approach_bound
+#print axioms QuantGrav.eigen_energy_lower
+#print axioms QuantGrav.weighted_energy_monotone
+#print axioms QuantGrav.oscillator_energy_bound
+#print axioms QuantGrav.tendsto_zero_of_antitone_average
+#print axioms QuantGrav.isometry_adjoint_shift
+#print axioms QuantGrav.finite_isometry_surjective
+#print axioms QuantGrav.resolvent_kernel_integral
+#print axioms QuantGrav.potential_exp_bound

@@ -1,0 +1,14 @@
+Part 1 (eps = 0.50)
+  max |v''/v - Q| (interior)            = 3.65e-03
+  max |theta' + theta^2 - Q| (interior) = 4.39e-03
+  int theta d rho = 0.693151   log(1/eps) = 0.693147
+  int theta^2/2 d rho = 0.500016   (1-eps)^2/(2 eps^2) = 0.500000
+Part 2 (null data of the effective wave versus the forward clock semigroup)
+  t = 0.5: ||S_t^* chi|| = 0.96524  ||D y_t|| = 0.96524  relative difference 4.3e-05
+  t = 1.0: ||S_t^* chi|| = 0.96433  ||D y_t|| = 0.96433  relative difference 2.5e-04
+  t = 1.5: ||S_t^* chi|| = 0.69799  ||D y_t|| = 0.69810  relative difference 1.4e-03
+  t = 2.0: ||S_t^* chi|| = 0.02816  ||D y_t|| = 0.02811  relative difference 6.3e-03
+Part 3 (norm of S_t^* chi, t = 0, 1, ..., 10)
+  centre 0.3: 6.06e-01 9.28e-02 2.23e-02 5.80e-03 1.52e-03 3.98e-04 1.04e-04 2.73e-05 7.14e-06 1.87e-06 4.89e-07
+  centre 1.0: 6.13e-01 5.28e-01 5.73e-02 1.44e-02 3.76e-03 9.85e-04 2.58e-04 6.76e-05 1.77e-05 4.63e-06 1.21e-06
+  centre 3.0: 6.13e-01 6.13e-01 6.13e-01 5.28e-01 5.71e-02 1.44e-02 3.75e-03 9.82e-04 2.57e-04 6.73e-05 1.76e-05

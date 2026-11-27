@@ -94,3 +94,11 @@ elab "#check_quant_grav_axioms" : command => do
 #print axioms QuantGrav.resolvent_orthogonality
 #print axioms QuantGrav.corner_boundary_ibp
 #print axioms QuantGrav.clock_self_pairing
+#print axioms QuantGrav.killing_potential
+#print axioms QuantGrav.killing_riccati
+#print axioms QuantGrav.zeta_theta
+#print axioms QuantGrav.clock_density_rho
+#print axioms QuantGrav.effective_wave_identity
+#print axioms QuantGrav.susy_square
+#print axioms QuantGrav.horizon_surface_gravity
+#print axioms QuantGrav.corner_approach_bound

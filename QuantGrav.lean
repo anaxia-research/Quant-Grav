@@ -11,3 +11,4 @@ import QuantGrav.Count
 import QuantGrav.Criterion
 import QuantGrav.AreaLaw
 import QuantGrav.ClockVacuum
+import QuantGrav.CornerSpectrum

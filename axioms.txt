@@ -1,4 +1,4 @@
-112 theorems in the QuantGrav namespace checked: each depends at most on propext, Classical.choice and Quot.sound.
+199 theorems in the QuantGrav namespace checked: each depends at most on propext, Classical.choice and Quot.sound.
 'QuantGrav.zeroPoint_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.zeroPoint_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.zeroPoint_card' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -26,3 +26,12 @@
 'QuantGrav.oscillator_count_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.jt_orthonormal' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.coherent_weyl_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.sum_oddCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.oddCount_le_fib' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.exists_oddCount_ge_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.fib_succ_le_goldenRatio_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.goldenRatio_pow_le_fib' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.oscillator_count_le_fib' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.oscillator_count_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.gap_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.round_corner_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

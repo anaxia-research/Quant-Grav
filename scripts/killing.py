@@ -9,7 +9,12 @@ applied to the null data at t = 0, in the variable chi = y' - theta y (chi = sqr
 semigroup is d_t chi = chi' - theta int_0^rho theta chi + chi(0) theta. We print both norms and their
 relative difference.
 Part 3. Remark 9.19: the norm of S_t^* chi for bumps chi centred at rho = 0.3, 1, 3, t = 0, ..., 10.
-Usage: python3 -I killing.py   (eps = 0.5; about one minute on one core)
+Part 4. Theorem 9.21 (Section 9.7): for the positive bump F(v) = exp(-1/(s(1-s))), s = (v - 0.6)/0.2, the
+clock vacuum variance mu_1^{v0}(F, F) = c_1(F, |R_1| F) before the cut (Galerkin method with M sine modes
+in tau = -log(1 - v)) is compared with the value (1/pi) int |g^(k)|^2/|k| dk of the half line chiral vacuum,
+where g(t) = (chi_t(0) - <theta, chi_t>)/sqrt(2) is the horizon profile O I F of Theorem 9.21(2), computed
+with the semigroup of Part 2; also int g^2 dt (equal to c_1(F) by Theorem 9.21(2)) and int g dt.
+Usage: python3 -I killing.py   (eps = 0.5; a few minutes on one core)
 """
 import numpy as np
 
@@ -118,7 +123,60 @@ def part3():
         print("  centre %.1f: " % c0 + " ".join("%.2e" % x for x in out))
 
 
+def bump(x, lo, hi):
+    y = np.zeros_like(x); m = (x > lo) & (x < hi); s = (x[m] - lo) / (hi - lo)
+    y[m] = np.exp(-1 / (s * (1 - s))); return y
+
+
+def dbump(x, lo, hi):
+    y = np.zeros_like(x); m = (x > lo) & (x < hi); s = (x[m] - lo) / (hi - lo)
+    y[m] = np.exp(-1 / (s * (1 - s))) * (1 - 2 * s) / (s * (1 - s)) ** 2 / (hi - lo); return y
+
+
+def cut_variance(v0, M, lo, hi, nq=4000):
+    t0, t1 = -np.log(1 - EPS), -np.log(1 - v0); T = t1 - t0
+    x, w = np.polynomial.legendre.leggauss(nq)
+    tau = t0 + (x + 1) * T / 2; w = w * T / 2; v = 1 - np.exp(-tau)
+    j = np.arange(1, M + 1)[:, None]; arg = j * np.pi * (tau[None, :] - t0) / T
+    f = np.sin(arg); df = (j * np.pi / T) * np.cos(arg)
+    Q = (df * (v * w)) @ df.T                      # c_1 on the sine modes
+    A = (df * (v ** 2 * w)) @ f.T; S = 0.5 * (A - A.T)   # sigma_1 on the sine modes
+    dF = dbump(v, lo, hi) * (1 - v)                # dF/dtau
+    xF = np.linalg.solve(Q, (df * (v * w)) @ dF)
+    L = np.linalg.cholesky(Q); Li = np.linalg.inv(L)
+    K = Li @ S @ Li.T
+    ev, U = np.linalg.eigh(K.T @ K)
+    absK = (U * np.sqrt(np.clip(ev, 0, None))) @ U.T
+    y = L.T @ xF
+    return T, y @ absK @ y, y @ y
+
+
+def part4():
+    lo, hi = 0.6, 0.8
+    print("Part 4 (limit of the clock vacua versus the half line chiral vacuum, F = bump on (%.1f, %.1f))" % (lo, hi))
+    for v0 in (0.99, 0.999, 0.9999, 0.99999):
+        T, mu, c = cut_variance(v0, 200, lo, hi)
+        print("  v0 = %.5f  T = %6.3f  mu_1^{v0}(F,F) = %.6e  c_1(F) = %.6e" % (v0, T, mu, c))
+    h, R = 0.002, 16.0
+    rho, v = grid(h, R)
+    th = 2 * (1 - v) / v ** 2
+    chi = 2 * (1 - v) * dbump(v, lo, hi)          # chi = D y = sqrt(2) U I F, y = v F
+    tmax = 14.0; steps = int(round(tmax / h))
+    g = np.empty(steps + 1); c = chi.copy()
+    for k in range(steps + 1):
+        g[k] = (c[0] - trap(th * c, h)) / np.sqrt(2)
+        if k < steps:
+            c = step_star(c, th, h)
+    N = 1 << 20
+    gg = np.zeros(N); gg[:g.size] = g
+    G = np.fft.rfft(gg) * h; kk = 2 * np.pi * np.fft.rfftfreq(N, d=h)
+    mu_ch = (2 / np.pi) * np.sum(np.abs(G[1:]) ** 2 / kk[1:]) * (kk[1] - kk[0])
+    print("  profile: c_1(F) = %.6e  int g^2 dt = %.6e  int g dt = %.1e" % (trap(chi ** 2, h) / 2, trap(g ** 2, h), trap(g, h)))
+    print("  half line chiral vacuum: (1/pi) int |g^(k)|^2/|k| dk = %.6e" % mu_ch)
+
+
 if __name__ == "__main__":
     part1()
     part2()
     part3()
+    part4()

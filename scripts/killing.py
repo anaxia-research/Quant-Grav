@@ -14,6 +14,10 @@ clock vacuum variance mu_1^{v0}(F, F) = c_1(F, |R_1| F) before the cut (Galerkin
 in tau = -log(1 - v)) is compared with the value (1/pi) int |g^(k)|^2/|k| dk of the half line chiral vacuum,
 where g(t) = (chi_t(0) - <theta, chi_t>)/sqrt(2) is the horizon profile O I F of Theorem 9.21(2), computed
 with the semigroup of Part 2; also int g^2 dt (equal to c_1(F) by Theorem 9.21(2)) and int g dt.
+Part 5. Theorem 9.24 (Section 9.8): for Cauchy data (Y_0, p_0) supported in [0, 3], the profile
+l(t) = (d_s - d_rho) Y at rho = 12 and Killing time s = 2t + 12 (the potential is below 1e-10 there) is
+recorded for -6 < t < 8; we compare int l^2 dt with ||xi||^2 = 2 E_K, the part t > 0 with
+||N xi||^2 = 2 c_1(X_0) computed from the null data on the ray s = rho, and check that l = 0 for 2t < -3.
 Usage: python3 -I killing.py   (eps = 0.5; a few minutes on one core)
 """
 import numpy as np
@@ -175,8 +179,57 @@ def part4():
     print("  half line chiral vacuum: (1/pi) int |g^(k)|^2/|k| dk = %.6e" % mu_ch)
 
 
+def part5():
+    # Theorem 9.24: the horizon profile at all clock times for compactly supported Cauchy data.
+    h, rfar, R1, umax = 0.004, 12.0, 3.0, 16.0
+    smax = rfar + umax
+    R = smax + R1 + 1.0
+    rho, v = grid(h, R)
+    n = rho.size
+    Q = -4 * (1 - v) / v ** 4
+    th = 2 * (1 - v) / v ** 2
+    dt = h / 2
+    Y0 = 50 * bump(rho, 0.5, R1) * np.sin(3 * rho)
+    P0 = 50 * bump(rho, 1.0, 2.5)
+    dY0 = np.gradient(Y0, h)
+    EK = 0.5 * trap(P0 ** 2 + dY0 ** 2 + Q * Y0 ** 2, h)
+    lap = lambda Y: np.concatenate(([0.0], (Y[2:] - 2 * Y[1:-1] + Y[:-2]) / h ** 2, [0.0]))
+    Yold = Y0.copy()
+    Ynew = Y0 + dt * P0 + 0.5 * dt ** 2 * (lap(Y0) - Q * Y0); Ynew[0] = 0.0; Ynew[-1] = 0.0
+    jf = int(round(rfar / h))
+    ray = np.zeros(n); ray[0] = Y0[0]
+    us, rm = [], []
+    Yprev = Yold.copy()
+    nsteps = int(round(smax / dt))
+    for k in range(1, nsteps + 1):
+        if k % 2 == 0 and k // 2 < n:
+            ray[k // 2] = Ynew[k // 2]
+        Yn = 2 * Ynew - Yold + dt ** 2 * (lap(Ynew) - Q * Ynew); Yn[0] = 0.0; Yn[-1] = 0.0
+        # r_- = (d_s - d_rho) Y at rho_far, time k dt
+        ds = (Yn[jf] - Yold[jf]) / (2 * dt)
+        dr = (Ynew[jf + 1] - Ynew[jf - 1]) / (2 * h)
+        us.append(k * dt - rfar); rm.append(ds - dr)
+        Yold, Ynew = Ynew, Yn
+    us = np.array(us); rm = np.array(rm)
+    t = us / 2
+    ell2 = rm ** 2
+    tot = np.sum((ell2[1:] + ell2[:-1]) * np.diff(t)) / 2
+    neg = t < 0
+    tneg = np.sum(((ell2[1:] + ell2[:-1]) * np.diff(t))[neg[1:]]) / 2
+    early = np.max(np.abs(rm[t < -R1 / 2 - 0.1]))
+    m = int(round(rfar / h))
+    chi0 = np.gradient(ray[:m], h) - th[:m] * ray[:m]
+    c1 = 0.5 * trap(chi0 ** 2, h)
+    print("Part 5 (horizon profile at all clock times versus the Killing energy, Theorem 9.24)")
+    print("  ||xi||^2 = 2 E_K = %.6f   int_R l^2 dt = %.6f   relative difference %.1e" % (2 * EK, tot, abs(tot - 2 * EK) / (2 * EK)))
+    print("  int_{t<0} l^2 dt = %.6f   2 (E_K - c_1(X_0)) = %.6f" % (tneg, 2 * (EK - c1)))
+    print("  int_{t>0} l^2 dt = %.6f   2 c_1(X_0) = ||N xi||^2 = %.6f" % (tot - tneg, 2 * c1))
+    print("  max |l(t)| for 2t < -R_1 - 0.2: %.1e" % early)
+
+
 if __name__ == "__main__":
     part1()
     part2()
     part3()
     part4()
+    part5()

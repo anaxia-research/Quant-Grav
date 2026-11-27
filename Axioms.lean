@@ -110,3 +110,14 @@ elab "#check_quant_grav_axioms" : command => do
 #print axioms QuantGrav.finite_isometry_surjective
 #print axioms QuantGrav.resolvent_kernel_integral
 #print axioms QuantGrav.potential_exp_bound
+#print axioms QuantGrav.loss_integral_eq
+#print axioms QuantGrav.coisometry_idempotent
+#print axioms QuantGrav.weak_limit_bound
+#print axioms QuantGrav.tendsto_setIntegral_Iic_neg
+#print axioms QuantGrav.half_speed_hasDerivAt
+#print axioms QuantGrav.covariance_kernel
+#print axioms QuantGrav.preimage_ibp
+#print axioms QuantGrav.integral_inv_sq_cap
+#print axioms QuantGrav.preimage_vector_field
+#print axioms QuantGrav.resolvent_gap_bound
+#print axioms QuantGrav.tendsto_gap_error

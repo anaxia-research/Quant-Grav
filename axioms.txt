@@ -1,4 +1,4 @@
-366 theorems in the QuantGrav namespace checked: each depends at most on propext, Classical.choice and Quot.sound.
+410 theorems in the QuantGrav namespace checked: each depends at most on propext, Classical.choice and Quot.sound.
 'QuantGrav.zeroPoint_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.zeroPoint_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.zeroPoint_card' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -73,3 +73,14 @@
 'QuantGrav.finite_isometry_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.resolvent_kernel_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.potential_exp_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.loss_integral_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.coisometry_idempotent' depends on axioms: [propext]
+'QuantGrav.weak_limit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.tendsto_setIntegral_Iic_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.half_speed_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.covariance_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.preimage_ibp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.integral_inv_sq_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.preimage_vector_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.resolvent_gap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.tendsto_gap_error' depends on axioms: [propext, Classical.choice, Quot.sound]

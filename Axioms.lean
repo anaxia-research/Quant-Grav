@@ -131,3 +131,16 @@ elab "#check_quant_grav_axioms" : command => do
 #print axioms QuantGrav.sin_sq_le_sq
 #print axioms QuantGrav.clock_variance_tendsto
 #print axioms QuantGrav.weyl_overlap_tendsto_one
+#print axioms QuantGrav.exp_entropy_le_sum_exp
+#print axioms QuantGrav.sum_mul_partial_eq
+#print axioms QuantGrav.weighted_exp_ge
+#print axioms QuantGrav.sum_mul_log_div_le
+#print axioms QuantGrav.gap_lower_plam
+#print axioms QuantGrav.second_moment_convolution
+#print axioms QuantGrav.count_all_radiation
+#print axioms QuantGrav.planck_threshold_iff
+#print axioms QuantGrav.exists_phase_ne_one
+#print axioms QuantGrav.commute_all_of_commute_conj
+#print axioms QuantGrav.tendsto_log_ratio
+#print axioms QuantGrav.weyl_phase_pow_card
+#print axioms QuantGrav.displacement_second_difference

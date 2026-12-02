@@ -146,32 +146,32 @@ def main():
         import matplotlib
         matplotlib.use('Agg')
         import matplotlib.pyplot as plt
-        plt.rcParams.update({'font.size': 9, 'axes.edgecolor': '#666666', 'axes.labelcolor': '#191919',
-                             'xtick.color': '#666666', 'ytick.color': '#666666'})
-        blue, orange, aqua = '#257de0', '#f47230', '#00b894'
-        fig, ax = plt.subplots(1, 2, figsize=(7.2, 2.9))
+        plt.rcParams.update({'font.size': 8, 'font.family': 'serif', 'axes.edgecolor': 'k', 'axes.labelcolor': 'k',
+                             'xtick.color': 'k', 'ytick.color': 'k'})
+        blue, orange, aqua = 'k', '0.35', '0.55'
+        fig, ax = plt.subplots(1, 2, figsize=(5.4, 2.0))
         Bs = np.arange(1, Bmax + 1)
-        ax[0].semilogy(Bs, [fib(B + 2) - 1 for B in Bs], color=blue, lw=2,
+        ax[0].semilogy(Bs, [fib(B + 2) - 1 for B in Bs], color=blue, lw=1.2,
                        label=r'upper bound $F_{B+2}-1$')
         ax[0].semilogy(Bs, maxc[1:], 'o', color=orange, ms=4, label=r'$\max_N c(N,B)$')
-        ax[0].semilogy(Bs, [fib(B + 2) / (B + 1) for B in Bs], '--', color=aqua, lw=2,
+        ax[0].semilogy(Bs, [fib(B + 2) / (B + 1) for B in Bs], '--', color=aqua, lw=1.2,
                        label=r'lower bound $F_{B+2}/(B+1)$')
         ax[0].set_xlabel(r'$B=\Lambda/(\hbar\nu_*)$')
         ax[0].set_ylabel('number of states')
-        ax[0].legend(frameon=False, fontsize=8)
+        ax[0].legend(frameon=False, fontsize=6, loc='upper left')
         ax[0].grid(alpha=0.25, lw=0.5)
         styles = {0.05: (blue, 'o', '-'), 0.1: (orange, 's', '--'), 0.2: (aqua, '^', ':')}
         for eps in (0.05, 0.1, 0.2):
             r = [x for x in rows if x[0] == eps]
             col, mk, ls = styles[eps]
-            ax[1].plot([x[2] for x in r], [x[3] for x in r], ls, marker=mk, color=col, lw=2, ms=4,
+            ax[1].plot([x[2] for x in r], [x[3] for x in r], ls, marker=mk, color=col, lw=1.0, ms=3,
                        label=rf'$\epsilon={eps}$')
-        ax[1].axhline(2 * math.pi, color='#666666', lw=1, ls='-.')
-        ax[1].text(0.45, 2 * math.pi - 1.6, r'$2\pi$', color='#191919', fontsize=8)
+        ax[1].axhline(2 * math.pi, color='k', lw=0.8, ls='-.')
+        ax[1].text(0.45, 2 * math.pi - 1.6, r'$2\pi$', color='k', fontsize=7)
         ax[1].set_xlabel(r'$T=\log\frac{1-\epsilon}{1-v_0}$')
         ax[1].set_ylabel(r'$T\,\nu_1(F_{90})$')
         ax[1].set_ylim(0, 23)
-        ax[1].legend(frameon=False, fontsize=8, loc='upper right')
+        ax[1].legend(frameon=False, fontsize=6.5, loc='upper right')
         ax[1].grid(alpha=0.25, lw=0.5)
         fig.tight_layout()
         fig.savefig(f'{out}/fig_arealaw.pdf')

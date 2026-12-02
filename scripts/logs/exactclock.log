@@ -1,0 +1,18 @@
+Exact clock on all radiation (Section 10)
+Part 1: min over 200 random profiles and lambda in {1/4,1/2,3/4,1} of u_*/(Jensen bound) = 1.0000000012
+Part 2: clock time to the corner, eps = 0.10
+  lambda = 0.25: rho_infty numerical 0.368571, closed form 0.368571, gap bound pi eps/(2 rho) = 0.42619
+  lambda = 0.50: rho_infty numerical 0.630000, closed form 0.630000, gap bound pi eps/(2 rho) = 0.24933
+  lambda = 0.75: rho_infty numerical 1.475916, closed form 1.476000, gap bound pi eps/(2 rho) = 0.10642
+  quadratic clock form: (1/2) int_a^tau v = 19.497 at tau = 40 (grows linearly)
+Part 3: smallest symplectic eigenvalue on functions supported in (eps, v0), eps = 0.10
+  T, nu(c), T nu(c), nu(q_1/4), nu(q_1/2), nu(q_3/4)
+     2   4.26487   8.5297  11.29933   8.57132   6.41263
+     4   1.61680   6.4672   7.90790   5.09382   3.10241
+     6   0.98594   5.9156   7.36802   4.37278   2.31649
+     8   0.71630   5.7304   7.25587   4.15083   2.00490
+    12   0.47230   5.6676   7.22822   4.04756   1.77352
+    16   0.35685   5.7096   7.23119   4.03587   1.70229
+    20   0.28837   5.7675   7.23729   4.03688   1.67833
+    24   0.24259   5.8222   7.24500   4.04017   1.67056
+  lower bounds pi eps (1-lambda)/(1-eps): 0.26180, 0.17453, 0.08727

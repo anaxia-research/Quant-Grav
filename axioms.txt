@@ -1,4 +1,4 @@
-471 theorems in the QuantGrav namespace checked: each depends at most on propext, Classical.choice and Quot.sound.
+551 theorems in the QuantGrav namespace checked: each depends at most on propext, Classical.choice and Quot.sound.
 'QuantGrav.zeroPoint_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.zeroPoint_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.zeroPoint_card' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -94,3 +94,16 @@
 'QuantGrav.sin_sq_le_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.clock_variance_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.weyl_overlap_tendsto_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.exp_entropy_le_sum_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.sum_mul_partial_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.weighted_exp_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.sum_mul_log_div_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.gap_lower_plam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.second_moment_convolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.count_all_radiation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.planck_threshold_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.exists_phase_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.commute_all_of_commute_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.tendsto_log_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.weyl_phase_pow_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.displacement_second_difference' depends on axioms: [propext, Classical.choice, Quot.sound]

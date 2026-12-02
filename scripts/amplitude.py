@@ -76,24 +76,24 @@ def make_fig(outdir):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
-    plt.rcParams.update({"font.size": 10, "font.family": "serif"})
+    plt.rcParams.update({"font.size": 8, "font.family": "serif"})
     ss = np.logspace(np.log10(0.35), 2.0, 300)
     re = [float(amp_exact(s).real * s**2) for s in ss]
     im = [float(amp_exact(s).imag * s**2) for s in ss]
     re_cf = [float(re_closed(s) * s**2) for s in ss]
     im_as = [float(-(1 + mp.log(s / 2)) / s) for s in ss]
-    fig, ax = plt.subplots(1, 2, figsize=(7.2, 2.9))
-    ax[0].semilogx(ss, re, color="#1f4e79", lw=2.0, label=r"$s^2\,\mathrm{Re}\,\mathcal{A}(s)$")
-    ax[0].semilogx(ss, re_cf, color="#e07b00", lw=1.0, ls="--", label=r"$\pi^2/12-\pi/(2s)+1/(2s^2)$")
+    fig, ax = plt.subplots(1, 2, figsize=(5.4, 2.0))
+    ax[0].semilogx(ss, re, color="k", lw=1.4, label=r"$s^2\,\mathrm{Re}\,\mathcal{A}(s)$")
+    ax[0].semilogx(ss, re_cf, color="0.45", lw=1.0, ls="--", label=r"$\pi^2/12-\pi/(2s)+1/(2s^2)$")
     ax[0].axhline(np.pi**2 / 12, color="0.6", lw=0.6)
     ax[0].set_xlabel(r"$s=\mathcal{A}_{\rm corner}/(4G_N\hbar)$")
-    ax[0].legend(frameon=False, fontsize=8, loc="lower right")
-    ax[0].set_title("real part (exact for $s\\geq 1/\\pi$)", fontsize=9)
-    ax[1].semilogx(ss, im, color="#1f4e79", lw=2.0, label=r"$s^2\,\mathrm{Im}\,\mathcal{A}(s)$")
-    ax[1].semilogx(ss, im_as, color="#e07b00", lw=1.0, ls="--", label=r"$-(1+\log(s/2))/s$")
+    ax[0].legend(frameon=False, fontsize=7, loc="lower right")
+    ax[0].set_title("real part (exact for $s\\geq 1/\\pi$)", fontsize=8)
+    ax[1].semilogx(ss, im, color="k", lw=1.4, label=r"$s^2\,\mathrm{Im}\,\mathcal{A}(s)$")
+    ax[1].semilogx(ss, im_as, color="0.45", lw=1.0, ls="--", label=r"$-(1+\log(s/2))/s$")
     ax[1].set_xlabel(r"$s$")
-    ax[1].legend(frameon=False, fontsize=8, loc="lower right")
-    ax[1].set_title("imaginary part and its $s^{-3}\\log s$ term", fontsize=9)
+    ax[1].legend(frameon=False, fontsize=7, loc="upper right")
+    ax[1].set_title("imaginary part and its $s^{-3}\\log s$ term", fontsize=8)
     for a in ax:
         a.spines["top"].set_visible(False)
         a.spines["right"].set_visible(False)

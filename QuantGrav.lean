@@ -18,3 +18,6 @@ import QuantGrav.ClockShift
 import QuantGrav.ClockDilation
 import QuantGrav.TwoCone
 import QuantGrav.ExactClock
+import QuantGrav.EveryDimension
+import QuantGrav.ClockDynamics
+import QuantGrav.ConeEvolution

@@ -2,8 +2,8 @@
 
 Lean 4 formalization accompanying the paper
 
-> D. Bhattacharjee, C. Demetriades, P. Samal, S. Singha Roy, R. Sadhu, P. Nandi, S. N. Thakur,
-> U. Bhattacharya, *Quantization of Gravity in Every Dimension* (2026).
+> S. Singha Roy, R. Sadhu, D. Bhattacharjee, P. Samal, P. Nandi, S. N. Thakur, U. Bhattacharya,
+> *Quantization of Gravity in Every Dimension* (2026).
 
 The paper quantizes the Cartan sector of vacuum gravity on the null cones of a causal diamond, in
 every spacetime dimension `D = d + 2 ≥ 4` and at finite Newton constant: the data whose conformal

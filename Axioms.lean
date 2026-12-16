@@ -171,3 +171,15 @@ elab "#check_quant_grav_axioms" : command => do
 #print axioms QuantGrav.patch_area_iff
 #print axioms QuantGrav.norm_phaseSL
 #print axioms QuantGrav.phaseSL_nat
+#print axioms QuantGrav.TurnCounter.sigma_corner
+#print axioms QuantGrav.TurnCounter.primitive_const_above
+#print axioms QuantGrav.TurnCounter.soft_sees_corner
+#print axioms QuantGrav.TurnCounter.pullback_expand
+#print axioms QuantGrav.TurnCounter.euler_homogeneous
+#print axioms QuantGrav.TurnCounter.ad_pow_self
+#print axioms QuantGrav.TurnCounter.trace_bracket_middle
+#print axioms QuantGrav.TurnCounter.trace_bracket_double
+#print axioms QuantGrav.TurnCounter.bracket_X_dX
+#print axioms QuantGrav.TurnCounter.bracket_X_X_dX
+#print axioms QuantGrav.TurnCounter.soft_bracket_two
+#print axioms QuantGrav.TurnCounter.gCoeff_values

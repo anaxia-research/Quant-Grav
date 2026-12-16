@@ -1,4 +1,4 @@
-652 theorems in the QuantGrav namespace checked: each depends at most on propext, Classical.choice and Quot.sound.
+687 theorems in the QuantGrav namespace checked: each depends at most on propext, Classical.choice and Quot.sound.
 'QuantGrav.zeroPoint_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.zeroPoint_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.zeroPoint_card' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -134,3 +134,15 @@
 'QuantGrav.patch_area_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.norm_phaseSL' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.phaseSL_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.TurnCounter.sigma_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.TurnCounter.primitive_const_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.TurnCounter.soft_sees_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.TurnCounter.pullback_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.TurnCounter.euler_homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.TurnCounter.ad_pow_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.TurnCounter.trace_bracket_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.TurnCounter.trace_bracket_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.TurnCounter.bracket_X_dX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.TurnCounter.bracket_X_X_dX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.TurnCounter.soft_bracket_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.TurnCounter.gCoeff_values' depends on axioms: [propext, Classical.choice, Quot.sound]

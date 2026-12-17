@@ -183,3 +183,11 @@ elab "#check_quant_grav_axioms" : command => do
 #print axioms QuantGrav.TurnCounter.bracket_X_X_dX
 #print axioms QuantGrav.TurnCounter.soft_bracket_two
 #print axioms QuantGrav.TurnCounter.gCoeff_values
+#print axioms QuantGrav.ChartConvergence.cauchy_factor
+#print axioms QuantGrav.ChartConvergence.conv_bound
+#print axioms QuantGrav.ChartConvergence.tau_factorial
+#print axioms QuantGrav.ChartConvergence.omega_factorial
+#print axioms QuantGrav.ChartConvergence.majorant
+#print axioms QuantGrav.ChartConvergence.constants_admissible
+#print axioms QuantGrav.ChartConvergence.numeric_constants
+#print axioms QuantGrav.ChartConvergence.lipschitz_sum

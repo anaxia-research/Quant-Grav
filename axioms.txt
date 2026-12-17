@@ -1,4 +1,4 @@
-687 theorems in the QuantGrav namespace checked: each depends at most on propext, Classical.choice and Quot.sound.
+750 theorems in the QuantGrav namespace checked: each depends at most on propext, Classical.choice and Quot.sound.
 'QuantGrav.zeroPoint_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.zeroPoint_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.zeroPoint_card' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -146,3 +146,11 @@
 'QuantGrav.TurnCounter.bracket_X_X_dX' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.TurnCounter.soft_bracket_two' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuantGrav.TurnCounter.gCoeff_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.ChartConvergence.cauchy_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.ChartConvergence.conv_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.ChartConvergence.tau_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.ChartConvergence.omega_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.ChartConvergence.majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.ChartConvergence.constants_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.ChartConvergence.numeric_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantGrav.ChartConvergence.lipschitz_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -73,3 +73,13 @@ curvature of the wave's energy and amplified by the cone. If it persists to the 
 one-particle norm diverges logarithmically in the infrared.
 Paper Lemma 10.57: an operator acting on each generator separately is never Hilbert-Schmidt; so second-order
 finiteness requires the generator-local parts of the pair-creating operator to cancel between the boundaries.
+
+## Narrow beams (paper version 13)
+
+`raymap3.py`: the first-order change delta(v) of the map from the lower to the upper area coordinate along the
+ingoing null rays, by exact null geodesics in eta + e u (Teukolsky wave), diamond centred off the wave's axis.
+Zeroth order to 3e-8; stable to 5e-7 under halving step and e. On two generators delta is far from Mobius
+(non-Mobius part 0.088 of 0.192, and 0.078 of 0.099). With the proved Lemma 10.59 (only Mobius reparametrizations
+commute with the vacuum complex structure) and Lemma 10.57 (generator-local operators are never Hilbert-Schmidt),
+this indicates, under the assumptions stated in the paper's Remark 10.60, that the loop with two exchanged modes
+diverges at second order, through the sum over generators.

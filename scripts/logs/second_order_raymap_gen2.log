@@ -1,0 +1,17 @@
+e = 0.0001 Newton residual 1.6237011735142914e-15
+e = -0.0001 Newton residual 1.3322676295501878e-15
+e = 0.0 Newton residual 9.936496070395151e-15
+zeroth order check, max|v' + v - 1| = 2.6474173520085742e-08
+generator (theta, phi) = (1.2000, 0.7000): max|delta| = 9.9167e-02;  max|delta - best quadratic| = 7.8285e-02
+   v = 0.150   delta =  4.26775e-03   non-Mobius part  2.226e-02
+   v = 0.210   delta = -1.02603e-02   non-Mobius part  2.725e-03
+   v = 0.270   delta = -1.69534e-02   non-Mobius part -6.742e-03
+   v = 0.330   delta = -7.07442e-03   non-Mobius part  2.598e-03
+   v = 0.390   delta = -4.35015e-02   non-Mobius part -3.213e-02
+   v = 0.450   delta = -6.94966e-02   non-Mobius part -5.420e-02
+   v = 0.510   delta =  7.91157e-03   non-Mobius part  2.937e-02
+   v = 0.570   delta =  4.84297e-02   non-Mobius part  7.829e-02
+   v = 0.630   delta = -2.15242e-02   non-Mobius part  1.896e-02
+   v = 0.690   delta = -8.77923e-02   non-Mobius part -3.444e-02
+   v = 0.750   delta = -9.77821e-02   non-Mobius part -2.933e-02
+   v = 0.810   delta = -8.37782e-02   non-Mobius part  2.004e-03

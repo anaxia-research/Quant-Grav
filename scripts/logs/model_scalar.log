@@ -1,0 +1,17 @@
+Coarse grids (rho to 16, 3201 points; t in [-24,24], 2401 points):
+ l      I_l (phi^3)      I_l (phi (d phi)^2)
+   1    4.2713e-03       1.4312e+00
+   2    7.7280e-04       1.1746e+00
+   4    1.0146e-04       8.0755e-01
+   8    7.8423e-06       3.9816e-01
+  16    5.5571e-07       1.0760e-01
+  32    3.6972e-08       1.8861e-01
+  64    2.3843e-09       1.5593e+00
+ 128    1.5137e-10       1.5701e+00
+Fine grids (rho to 18, 7201 points; t in [-26,26], 5201 points):
+  16    5.5571e-07       1.2386e+00
+  64    2.3843e-09       3.8300e-01
+ 128    1.5137e-10       9.1774e-02
+ 256    9.5334e-12       2.7440e-01
+phi^3: identical on both grids, I_l ~ l^-4.  Derivative coupling: not converged (integrand does not decay towards
+the cones; see vertex_decay_out.txt).

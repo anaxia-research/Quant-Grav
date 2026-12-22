@@ -105,3 +105,19 @@ Second-order finiteness is open.
 * Focusing (Prop. 10.64, proved): with the Minkowski vacuum, the area gauge gives on each cone a generator-local
   operator with nonzero pair-creating part.
 * Not done: the gravitational computation with master functions; whether the generator-local parts cancel.
+
+## Regulator cost (paper version 16)
+
+With a smooth regulator at hyperbolic distance rho_c from the centre (`scripts/model/scalar_model_reg.py`), the
+model amplitudes are well defined (grid independent). HS^2 = sum_L (2L+1) I_L (`reg_hs.py`):
+
+| rho_c | phi^3 | phi (d phi)^2 | / e^{2 rho_c} |
+|---|---|---|---|
+| 3 | 0.0200 | 8.37 | 0.0207 |
+| 4 | 0.0211 | 63.8 | 0.0214 |
+| 5 | 0.0212 | 474 | 0.0215 |
+| 6 | 0.0211 | 3491 | 0.0214 |
+
+The dimensionless coupling converges; the coupling with gravity's conformal weight grows as e^{2 rho_c}, i.e. as
+A/delta^2 with delta ~ 2R e^{-rho_c} the distance of the regulator from the corner: an area-law quadratic
+divergence that a corner counterterm cannot absorb (Prop. 10.62). The gravitational spin-2 computation is not done.

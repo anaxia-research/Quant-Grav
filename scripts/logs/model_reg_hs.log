@@ -1,0 +1,6 @@
+ rho_c    HS^2 (phi^3)      HS^2 (phi (d phi)^2)    ratio to e^{2 rho_c}
+  3.0   2.0004e-02        8.3690e+00             0.0207
+  4.0   2.1094e-02        6.3774e+01             0.0214
+  5.0   2.1163e-02        4.7395e+02             0.0215
+  6.0   2.1148e-02        3.4909e+03             0.0214
+fit of log HS^2 (derivative coupling) against rho_c: slope = 2.011

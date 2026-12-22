@@ -130,3 +130,8 @@ modular scalar mode). Verified to rounding (relative 1e-14 to 1e-17) at l = 2, 5
 Remaining for milestone 1: modular-frequency projection on the cone data; separation of l-2, l, l+2.
 Then milestone 2: the cubic Einstein vertex between the background wave and these modes (the source code of
 `scripts/second_order/source2.py` applies), and milestone 3: the regulated pair-creation sum for gravity.
+
+### Paper version 17
+The spin-2 milestone is now in the paper as Lemma 10.67 (Hertz potentials in harmonic gauge, with proof and the
+check table up to l = 200) and Remark 10.68 (status of the gravitational computation: modular projection,
+angular separation, cubic Einstein vertex and regulated sum still to do). PDF and hostile-referee report in `paper/`.

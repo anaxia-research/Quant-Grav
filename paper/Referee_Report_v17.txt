@@ -1,0 +1,13 @@
+Hostile referee pass, version 17
+- Lemma 10.67: symmetry (pair symmetry), divergence (antisymmetry in mu-alpha against symmetric d d d psi),
+  trace (W traceless), box h = W d d box psi = 0. With div h = 0 and tr h = 0 the linearized Ricci tensor reduces
+  to -1/2 box h = 0, and the harmonic (de Donder) condition holds. Proof correct and complete.
+- Angular content l-2..l+2: a constant rank-4 tensor contracted with second derivatives of an l-mode; correct.
+- Numerics: linearized Ricci computed independently from all second derivatives of h (not from the lemma's
+  shortcut), relative 3e-16 to 9e-16 at l = 10, 50, 200; div, trace, box psi at rounding. The radial functions
+  come from DOP853 with rtol 1e-12, segment-rescaled; derivatives via the radial equation, so the Ricci test
+  checks the construction, and the box-psi column checks the radial function itself (1e-14 at l = 200). Sound.
+- Remark 10.68 correctly says the modes are not modular eigenmodes and that milestones 2-3 are not done.
+  No claim that gravity is UV finite or that the A/delta^2 law is removed. No overclaim.
+- Bibliography: no references added; earlier DOIs (Teukolsky 1982, Segal 1981, Czimek-Graf 2022) unchanged.
+Overall: correct, a modest but solid step. Full quantization not established; title accurate.

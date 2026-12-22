@@ -83,3 +83,13 @@ Zeroth order to 3e-8; stable to 5e-7 under halving step and e. On two generators
 commute with the vacuum complex structure) and Lemma 10.57 (generator-local operators are never Hilbert-Schmidt),
 this indicates, under the assumptions stated in the paper's Remark 10.60, that the loop with two exchanged modes
 diverges at second order, through the sum over generators.
+
+## Correction (paper version 14)
+
+The version-13 conclusion that the pair-creating part fails the Hilbert-Schmidt test is WITHDRAWN. The test of
+Lemma 10.57 uses variations concentrated in angle with a fixed profile along the generators; in the linear
+evolution the angular momentum L is delayed in modular time by 2 log L + c(w) (`ldelay.py`), so such variations are
+not carried by the ingoing rays of `raymap3.py`, which describe high frequency along the generators.
+Proved in v14: a multiplication cannot cancel a non-Mobius reparametrization (Lemma 10.60), and a corner
+counterterm (e.g. proportional to the area) can absorb only divergences proportional to <phi, psi> (Prop. 10.62).
+Second-order finiteness is open.

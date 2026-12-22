@@ -1,0 +1,10 @@
+w = 0.5  L =      2:  delay =  2.54118   2 log L =  1.38629   difference =  1.15488
+w = 0.5  L =     10:  delay =  5.36354   2 log L =  4.60517   difference =  0.75837
+w = 0.5  L =    100:  delay =  9.87812   2 log L =  9.21034   difference =  0.66778
+w = 0.5  L =   1000:  delay =  14.47428   2 log L =  13.81551   difference =  0.65877
+w = 0.5  L =  10000:  delay =  19.07855   2 log L =  18.42068   difference =  0.65787
+w = 2.0  L =      2:  delay =  0.90000   2 log L =  1.38629   difference = -0.48629
+w = 2.0  L =     10:  delay =  3.30988   2 log L =  4.60517   difference = -1.29529
+w = 2.0  L =    100:  delay =  7.79154   2 log L =  9.21034   difference = -1.41880
+w = 2.0  L =   1000:  delay =  12.38733   2 log L =  13.81551   difference = -1.42818
+w = 2.0  L =  10000:  delay =  16.99160   2 log L =  18.42068   difference = -1.42908

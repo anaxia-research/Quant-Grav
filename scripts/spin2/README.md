@@ -21,3 +21,23 @@ modes live (rho near arcsinh(l/w) + 0.7), relative to the scale of each quantity
 | 200 | 9.9e-15 | 8.7e-16 | 6.2e-16 | 3.9e-17 |
 
 Item (i) of milestone 1 is done. Items (ii) modular-frequency projection and (iii) separation of l-2, l, l+2 remain.
+
+## Modular frequency and angular separation (modular.py, fitk.py, project.py)
+
+Static frame: the linearized Weyl tensor of h in the flat orthonormal frame along (tau, rho, theta, phi), times
+Omega^2 (its conformal weight); there the modular flow is tau-translation. Psi0 = C(l,m,l,m).
+
+1. Exact modular structure (fitk_out.txt): along the flow, Psi0 of a constant-W mode built on a frequency-w scalar is
+   exactly sum_{k=-3}^{3} e^{k tau}(a_k cos w tau + b_k sin w tau): held-out error 1e-15 with |k| <= 3, coefficients
+   for |k| = 4, 5 at 1e-10 of the others; |k| <= 2 fails (1e-3). So these modes have modular frequencies
+   +-w - i k, k = -3..3; only k = 0 is a real frequency, and the k != 0 parts grow like e^{|k| tau} toward the tips
+   (not normalizable). The real-frequency projection is the k = 0 term; it solves the field equations by itself
+   (the static equations are tau-invariant and the exponentials are linearly independent).
+2. Angular separation of the k = 0, e^{-i w tau} part in spin-weighted harmonics 2Y_jm (project_l*_out.txt), w = 1.5,
+   two W seeds, rho = 0.8, 1.4, 2.0, 2.6:
+   - fit residual <= 5e-14, Parseval defect <= 7e-12 (harmonic orthonormality <= 6e-10 at l = 20);
+   - only j = max(2, l-2) ... l+2 present; all other j at 1e-8 relative (interpolation level of chi);
+   - one radial function per (w, j): c_jm(rho)/c_jm(0.8) agrees over all m and both seeds to 1e-7 to 2e-6.
+   Done for l = 2, 5, 10, 20.
+Milestone 1 is complete for the Weyl scalar. Open for milestone 2: the metric perturbation of the projected mode in
+a gauge suited to the vertex (the projection above is of the gauge-invariant Weyl field).

@@ -135,3 +135,9 @@ Then milestone 2: the cubic Einstein vertex between the background wave and thes
 The spin-2 milestone is now in the paper as Lemma 10.67 (Hertz potentials in harmonic gauge, with proof and the
 check table up to l = 200) and Remark 10.68 (status of the gravitational computation: modular projection,
 angular separation, cubic Einstein vertex and regulated sum still to do). PDF and hostile-referee report in `paper/`.
+
+### Paper version 18: modular projection (milestone 1 complete for the Weyl field)
+The static-frame Weyl scalar of each constant-W mode is exactly a sum of seven modular exponentials
+e^{k tau} e^{+-i w tau}, k = -3..3; the real-frequency part is k = 0 and solves the equations by itself
+(Lemma 10.69). Its spin-weighted harmonic content is j = max(2, l-2)..l+2 with one radial function per (w, j)
+(l = 2, 5, 10, 20). Next: metric reconstruction of the projected modes, then the cubic vertex.

@@ -1,0 +1,16 @@
+spin-weighted harmonics orthonormality error: 2.5979218879022976e-14
+W seed 0 rho 0.8: fit residual 4.0e-15; Parseval defect 2.2e-16; |c_j| 2:6.98e-08 3:5.14e+01 4:1.92e+01 5:1.87e+01 6:5.12e+00 7:4.67e+00 8:5.29e-08 9:5.27e-08 10:6.10e-08  (11s)
+W seed 0 rho 1.4: fit residual 1.3e-14; Parseval defect 6.7e-16; |c_j| 2:3.29e-07 3:7.01e+01 4:4.20e+01 5:6.71e+01 6:3.11e+01 7:5.48e+01 8:8.43e-07 9:6.76e-07 10:6.18e-07  (1s)
+W seed 0 rho 2.0: fit residual 5.1e-14; Parseval defect 0.0e+00; |c_j| 2:1.77e-06 3:7.55e+01 4:5.42e+01 5:1.07e+02 6:6.31e+01 7:1.51e+02 8:2.17e-06 9:1.70e-06 10:1.82e-06  (1s)
+W seed 0 rho 2.6: fit residual 6.9e-15; Parseval defect 8.3e-15; |c_j| 2:8.55e-06 3:7.64e+01 4:5.77e+01 5:1.23e+02 6:7.94e+01 7:2.16e+02 8:8.89e-06 9:9.05e-06 10:1.03e-05  (1s)
+W seed 1 rho 0.8: fit residual 4.1e-15; Parseval defect 0.0e+00; |c_j| 2:1.51e-07 3:6.99e+01 4:4.26e+01 5:2.26e+01 6:1.04e+01 7:7.01e+00 8:1.11e-07 9:1.16e-07 10:1.23e-07  (10s)
+W seed 1 rho 1.4: fit residual 1.3e-14; Parseval defect 2.2e-16; |c_j| 2:8.87e-07 3:9.53e+01 4:9.32e+01 5:8.11e+01 6:6.29e+01 7:8.22e+01 8:8.66e-07 9:9.80e-07 10:9.23e-07  (1s)
+W seed 1 rho 2.0: fit residual 4.9e-14; Parseval defect 1.1e-16; |c_j| 2:3.08e-06 3:1.03e+02 4:1.20e+02 5:1.30e+02 6:1.28e+02 7:2.27e+02 8:2.83e-06 9:2.89e-06 10:2.56e-06  (1s)
+W seed 1 rho 2.6: fit residual 6.6e-15; Parseval defect 8.4e-15; |c_j| 2:1.62e-05 3:1.04e+02 4:1.28e+02 5:1.49e+02 6:1.61e+02 7:3.24e+02 8:2.30e-05 9:2.40e-05 10:1.90e-05  (1s)
+
+radial uniqueness: c_jm(rho)/c_jm(rho0) for both seeds and every m should coincide (one R_j per j)
+  j 3: 10 (seed, m) pairs; R_j(rho)/R_j(0.8) = +1.1058e+00-7.9738e-01i, +2.6156e-01-1.4436e+00i, -9.2752e-01-1.1600e+00i; max spread 1.8e-06
+  j 4: 8 (seed, m) pairs; R_j(rho)/R_j(0.8) = +1.9842e+00-9.2161e-01i, +1.3400e+00-2.4826e+00i, -8.8342e-01-2.8735e+00i; max spread 4.5e-07
+  j 5: 10 (seed, m) pairs; R_j(rho)/R_j(0.8) = +3.3058e+00-1.3841e+00i, +3.2221e+00-4.7523e+00i, -9.8036e-01-6.5241e+00i; max spread 5.1e-07
+  j 6: 8 (seed, m) pairs; R_j(rho)/R_j(0.8) = +5.7586e+00-1.8916e+00i, +8.2695e+00-9.1197e+00i, +6.0179e-01-1.5485e+01i; max spread 3.6e-07
+  j 7: 10 (seed, m) pairs; R_j(rho)/R_j(0.8) = +1.1132e+01-3.6845e+00i, +2.2836e+01-2.2964e+01i, +6.3593e+00-4.5757e+01i; max spread 3.4e-07

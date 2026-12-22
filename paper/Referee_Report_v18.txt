@@ -1,0 +1,14 @@
+Hostile referee pass, version 18
+- Lemma 10.69: correct; linear independence of e^{lambda_j tau} (distinct complex exponents) over functions of the
+  other variables is standard (Vandermonde/Wronskian). Proof complete.
+- Eq. (seven exponentials) is presented as a numerical observation, not a theorem: appropriate. The fit is honest:
+  held-out points, the |k| = 4,5 coefficients come out 1e-10 of the rest, and |k| <= 2 fails. A proof (the
+  modular generator acting on constant Weyl-type tensors with spectrum -3..3) would be welcome but is not claimed.
+- Static-frame weight Omega^2 for the lowered Weyl tensor in an orthonormal frame: consistent with the conformal
+  invariance of C^a_bcd; the tau-structure found confirms it (a wrong weight would add non-exponential factors).
+- Angular table: Parseval and leakage figures match the logs (worst over radii). The radial-uniqueness test is a
+  genuine independent check (different W, different m). Values for j outside l-2..l+2 at 1e-8 are attributed to
+  Hermite interpolation of chi; plausible (cubic Hermite, step 1e-4).
+- Remark 10.70 is accurate: metric reconstruction, vertex and regulated sum not done. No overclaim.
+- Bibliography: unchanged.
+Overall: correct. Full quantization not established; title accurate.

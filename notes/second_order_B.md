@@ -41,3 +41,15 @@ Step 4 has a structural risk: any part of B(u, .) that acts by multiplication al
 (local in the generator label, as the focusing along null generators is) is not Hilbert-Schmidt,
 because each of the infinitely many angular modes contributes the same amount. Whether such parts
 cancel between the lower and upper boundaries is the decisive question; it is not settled here.
+
+## Step 2 done (scripts/second_order)
+
+For Teukolsky's even-parity l = 2, m = 0 wave (polarized, axisymmetric) the exact second-order source of the reduced
+Einstein equations in harmonic gauge was computed by automatic differentiation, and the second-order field generated
+inside the flat diamond (zero data on the lower boundary) was evaluated on the upper cone by the retarded integral.
+Grids of spacing 0.02 and 0.01 agree to about 0.5 per cent. The cross polarization vanishes to rounding. After the
+pulse has passed, h2_+ and h2_tt do not decay (a shear offset of nonlinear-memory type and the nearly isotropic field
+of the energy of the wave). Logs: `scripts/logs/second_order_*.log`.
+
+Next: step 3, reading these harmonic-gauge components as radiative data of the upper chart (area gauge, quadratic
+chart corrections), and step 4, the one-particle and Hilbert-Schmidt norms.

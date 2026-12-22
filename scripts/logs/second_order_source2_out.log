@@ -1,0 +1,4 @@
+linear part (should vanish): 8.348877145181177e-14
+linear part + box/2 for a test field (should vanish): 1.3322676295501878e-15
+2000 sources in 15.78 s; max 126319.73090127159
+symmetric: 2.303181645402219e-08

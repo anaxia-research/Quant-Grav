@@ -93,3 +93,15 @@ not carried by the ingoing rays of `raymap3.py`, which describe high frequency a
 Proved in v14: a multiplication cannot cancel a non-Mobius reparametrization (Lemma 10.60), and a corner
 counterterm (e.g. proportional to the area) can absorb only divergences proportional to <phi, psi> (Prop. 10.62).
 Second-order finiteness is open.
+
+## The vertex near the cones (paper version 15)
+
+* Conformal weights (Prop. 10.63, proved): in the frame R x H^3, a dimensionless cubic coupling carries Omega,
+  a coupling of dimension of length and the cubic vertex of gravity carry Omega^{-1}, which does not vanish at
+  the cones.
+* Model A (`scripts/model/`): for lambda phi^3 the pair-creating weights I_L decay as L^-4 on two grids and the
+  second-order Hilbert-Schmidt test passes; for kappa phi (d phi)^2 the vertex weight stays O(1) out to the cones
+  and the amplitudes need a regulator there.
+* Focusing (Prop. 10.64, proved): with the Minkowski vacuum, the area gauge gives on each cone a generator-local
+  operator with nonzero pair-creating part.
+* Not done: the gravitational computation with master functions; whether the generator-local parts cancel.

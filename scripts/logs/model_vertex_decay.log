@@ -1,0 +1,6 @@
+rho =   2:  max|FT(Omega u)| = 7.726e-02   max|FT(Omega^-1 u)| = 4.690e+00
+rho =   4:  max|FT(Omega u)| = 1.522e-03   max|FT(Omega^-1 u)| = 4.553e+00
+rho =   8:  max|FT(Omega u)| = 5.012e-07   max|FT(Omega^-1 u)| = 4.501e+00
+rho =  12:  max|FT(Omega u)| = 1.242e-10   max|FT(Omega^-1 u)| = 2.401e+00
+rho =  16:  max|FT(Omega u)| = 6.141e-14   max|FT(Omega^-1 u)| = 5.056e+00
+rho =  20:  max|FT(Omega u)| = 1.633e-17   max|FT(Omega^-1 u)| = 4.490e+00

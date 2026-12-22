@@ -22,3 +22,4 @@ These are harmonic-gauge components; reading them as radiative data of the upper
 | `curvature.py` | second-order curvature during and after the pulse (paper v11, Section 10) |
 | `memory.py`, `memory_corr.py`, `memory_norm2.py` | memory along a generator and its one-particle norm (paper v12) |
 | `raymap3.py`, `raymap3_fine.py`, `raymap2.py` | narrow-beam ray map and Mobius test (paper v13) |
+| `ldelay.py` | angular-momentum delay of the linear evolution; basis of the v14 correction |

@@ -141,3 +141,10 @@ The static-frame Weyl scalar of each constant-W mode is exactly a sum of seven m
 e^{k tau} e^{+-i w tau}, k = -3..3; the real-frequency part is k = 0 and solves the equations by itself
 (Lemma 10.69). Its spin-weighted harmonic content is j = max(2, l-2)..l+2 with one radial function per (w, j)
 (l = 2, 5, 10, 20). Next: metric reconstruction of the projected modes, then the cubic vertex.
+
+### Paper version 19: correction of the radial start, regularity at the centre
+The v17-v18 radial solver started with a WKB slope that admixed the singular solution rho^-l. Fixed (regular series);
+all spin-2 tables rerun, no conclusion changed. With the fix the k = 0 parts are regular at rho = 0 (l = 2).
+Corrected from v18: components outside l-2..l+2 are below 3e-7 (not 1e-8), and completeness of the family is not proved.
+Metric reconstruction (`scripts/spin2/reconstruct.py`) does NOT pass its test yet (relative errors 0.2 to 12); it is the
+open first step of milestone 2.

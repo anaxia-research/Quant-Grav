@@ -1,0 +1,4 @@
+l = 2, w = 1.5
+ point tau +0.24 rho 1.41: orbit fit 4.1e-15; |R0| 5.038e+02, |k!=0 part| 5.357e+03; |Riem[h] - R0|/|R0| 2.1e-01; |Ric[h]|/|R0| 3.2e-01; |Riem[h] - full|/|R0| 1.1e+01; |x.h| 2e+00  (15s)
+ point tau -0.36 rho 0.98: orbit fit 2.4e-14; |R0| 1.806e+02, |k!=0 part| 4.222e+03; |Riem[h] - R0|/|R0| 1.2e+01; |Ric[h]|/|R0| 2.0e+01; |Riem[h] - full|/|R0| 2.3e+01; |x.h| 2e+00  (2s)
+ point tau -0.36 rho 1.60: orbit fit 3.4e-15; |R0| 5.381e+02, |k!=0 part| 1.617e+04; |Riem[h] - R0|/|R0| 5.2e-01; |Ric[h]|/|R0| 4.4e-01; |Riem[h] - full|/|R0| 3.0e+01; |x.h| 3e+00  (2s)

@@ -16,9 +16,9 @@ modes live (rho near arcsinh(l/w) + 0.7), relative to the scale of each quantity
 
 | l | box psi | linearized Ricci of h | div h | tr h |
 |---|---|---|---|---|
-| 10 | 6.4e-16 | 3.1e-16 | 3.4e-16 | 8.0e-17 |
-| 50 | 7.6e-16 | 4.3e-16 | 2.2e-16 | 1.2e-16 |
-| 200 | 9.9e-15 | 8.7e-16 | 6.2e-16 | 3.9e-17 |
+| 10 | 3.2e-16 | 3.3e-16 | 3.0e-16 | 1.6e-16 |
+| 50 | 5.4e-16 | 4.1e-16 | 4.5e-16 | 1.4e-16 |
+| 200 | 9.5e-15 | 7.6e-16 | 5.2e-16 | 1.3e-16 |
 
 Item (i) of milestone 1 is done. Items (ii) modular-frequency projection and (iii) separation of l-2, l, l+2 remain.
 
@@ -36,8 +36,21 @@ Omega^2 (its conformal weight); there the modular flow is tau-translation. Psi0 
 2. Angular separation of the k = 0, e^{-i w tau} part in spin-weighted harmonics 2Y_jm (project_l*_out.txt), w = 1.5,
    two W seeds, rho = 0.8, 1.4, 2.0, 2.6:
    - fit residual <= 5e-14, Parseval defect <= 7e-12 (harmonic orthonormality <= 6e-10 at l = 20);
-   - only j = max(2, l-2) ... l+2 present; all other j at 1e-8 relative (interpolation level of chi);
+   - only j = max(2, l-2) ... l+2 present; all other j below 3e-7 relative (attributed to interpolation of chi);
    - one radial function per (w, j): c_jm(rho)/c_jm(0.8) agrees over all m and both seeds to 1e-7 to 2e-6.
    Done for l = 2, 5, 10, 20.
 Milestone 1 is complete for the Weyl scalar. Open for milestone 2: the metric perturbation of the projected mode in
 a gauge suited to the vertex (the projection above is of the gauge-invariant Weyl field).
+
+## Correction (paper v19): radial start value
+
+The first version of spin2_highl.py started the radial equation with the WKB slope sqrt(V - w^2), which admixes the
+singular solution rho^-l; near the centre the curvature then grew like rho^-7 for l = 2. It now starts on the regular
+series rho^(l+1)(1 + a rho^2 + b rho^4). centre_test.py compares the old table (spin2_highl_old.py), the new one and
+the closed form: with the regular start the k = 0 and k != 0 parts both have finite limits at rho = 0
+(centre_test_out.txt). All tables above were rerun; no conclusion changed. Completeness of the mode family is not proved.
+
+## Unfinished: metric reconstruction (reconstruct.py)
+
+Radial-gauge reconstruction h = -2 int lam(1-lam) R0(lam x) x x. NOT yet passing: the linearized Riemann tensor of h
+misses R0 by relative errors 0.2 to 12 at the test points (reconstruct_l2_out.txt). Do not use its output.

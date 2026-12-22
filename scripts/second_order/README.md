@@ -20,3 +20,4 @@ by two orders of magnitude) h2_+ and h2_tt do not decay: the second-order field 
 almost isotropic h2_tt, the field of the energy of the wave, and a shear offset of the kind of nonlinear memory.
 These are harmonic-gauge components; reading them as radiative data of the upper chart is step 3, not done here.
 | `curvature.py` | second-order curvature during and after the pulse (paper v11, Section 10) |
+| `memory.py`, `memory_corr.py`, `memory_norm2.py` | memory along a generator and its one-particle norm (paper v12) |

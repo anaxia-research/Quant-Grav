@@ -62,3 +62,14 @@ remainder: the persistent tail is, within accuracy, curvature free (a change of 
 memory offset). The open point is whether a memory offset survives into the radiative data; if it persists to
 the upper tip its one-particle norm diverges logarithmically in the infrared. Log:
 `scripts/logs/second_order_curvature_out.log`.
+
+## Memory along a generator and the Hilbert-Schmidt criterion (paper version 12)
+
+`memory.py`, `memory_corr.py`, `memory_norm2.py`: the second-order radiative curvature along one generator of the
+upper cone (deflected generator, transported frame, exact first-order corrections), integrated through the shear
+equation of the converging cone to the offset X of the conformal metric of the cuts. First order: the offset
+returns to zero within accuracy (-0.11 against a peak of 4.06). Second order: -736 at the cap, driven by the
+curvature of the wave's energy and amplified by the cone. If it persists to the upper tip, the chiral
+one-particle norm diverges logarithmically in the infrared.
+Paper Lemma 10.57: an operator acting on each generator separately is never Hilbert-Schmidt; so second-order
+finiteness requires the generator-local parts of the pair-creating operator to cancel between the boundaries.

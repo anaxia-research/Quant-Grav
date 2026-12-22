@@ -1,0 +1,11 @@
+{'c': 20.0, 'a': 2.0, 'rho_range': (18.0, 22.0), 'areal_r_min_in_ball': 19.014, 'tau_star': np.float64(2.1648), 'T_cap': np.float64(1.9483), 'proper_radius': np.float64(2.1016), 'size': np.float64(0.0013), 'lapse_ratio': 1.01}
+{'c': 6.0, 'a': 2.0, 'rho_range': (4.0, 8.0), 'areal_r_min_in_ball': 5.062, 'tau_star': np.float64(2.663), 'T_cap': np.float64(2.3967), 'proper_radius': np.float64(2.3622), 'size': np.float64(0.086), 'lapse_ratio': 1.134}
+{'c': 3.0, 'a': 1.5, 'rho_range': (1.5, 4.5), 'areal_r_min_in_ball': 2.667, 'tau_star': np.float64(2.5725), 'T_cap': np.float64(2.3153), 'proper_radius': np.float64(2.1049), 'size': np.float64(0.4673), 'lapse_ratio': 1.6}
+{'c': 2.0, 'a': 1.2, 'rho_range': (0.8, 3.2), 'areal_r_min_in_ball': 2.113, 'tau_star': np.float64(2.9375), 'T_cap': np.float64(2.6438), 'proper_radius': np.float64(2.0103), 'size': np.float64(0.8574), 'lapse_ratio': 3.162}
+{'c': 1.5, 'a': 0.85, 'rho_range': (0.65, 2.35), 'areal_r_min_in_ball': 2.035, 'tau_star': np.float64(2.9618), 'T_cap': np.float64(2.6656), 'proper_radius': np.float64(1.6317), 'size': np.float64(0.6322), 'lapse_ratio': 4.977}
+embedded and nested fronts up to the caps:
+20.0 2.0 (True, True)
+6.0 2.0 (True, True)
+3.0 1.5 (True, True)
+2.0 1.2 (True, True)
+1.5 0.85 (True, True)

@@ -1,0 +1,22 @@
+data and variations supported in v <= 0.8:
+corner value C(X) = [-0.03656899  0.03584058]
+eta =  0.2000: Phi^*sigma = -1.8463501080e-02   Psi^*sigma - dC^dB = -1.8463501080e-02   |dB(Y) - dC(Y)/2| = 1.75e-09   defect =  3.990e-16
+               Phi(X) at the ends: 0.0e+00, 0.0e+00
+eta =  0.0500: Phi^*sigma = -1.8463501080e-02   Psi^*sigma - dC^dB = -1.8463501080e-02   |dB(Y) - dC(Y)/2| = 2.80e-08   defect =  5.655e-16
+               Phi(X) at the ends: 0.0e+00, 0.0e+00
+eta =  0.0125: Phi^*sigma = -1.8463501080e-02   Psi^*sigma - dC^dB = -1.8463501080e-02   |dB(Y) - dC(Y)/2| = 4.47e-07   defect =  1.041e-17
+               Phi(X) at the ends: 0.0e+00, 0.0e+00
+eta =  0.0030: Phi^*sigma = -1.8463501080e-02   Psi^*sigma - dC^dB = -1.8463501080e-02   |dB(Y) - dC(Y)/2| = 7.70e-06   defect = -2.116e-16
+               Phi(X) at the ends: 0.0e+00, 0.0e+00
+inversion: |Phi(X_k) - Z|_sup = 1.1102230246251565e-16
+data and variations reaching up to v = 0.995 (inside every layer below):
+corner value C(X) = [-0.04867643  0.047871  ]
+eta =  0.2000: Phi^*sigma =  7.0853544864e-02   Psi^*sigma - dC^dB =  7.0853544864e-02   |dB(Y) - dC(Y)/2| = 1.39e-01   defect = -1.256e-02
+               Phi(X) at the ends: 0.0e+00, 0.0e+00
+eta =  0.0500: Phi^*sigma =  8.3041297469e-02   Psi^*sigma - dC^dB =  8.3041297469e-02   |dB(Y) - dC(Y)/2| = 1.79e-03   defect = -3.769e-04
+               Phi(X) at the ends: 0.0e+00, 0.0e+00
+eta =  0.0125: Phi^*sigma =  8.3418048802e-02   Psi^*sigma - dC^dB =  8.3418048802e-02   |dB(Y) - dC(Y)/2| = 6.65e-07   defect = -1.766e-07
+               Phi(X) at the ends: 0.0e+00, 0.0e+00
+eta =  0.0030: Phi^*sigma =  8.3418225379e-02   Psi^*sigma - dC^dB =  8.3418225379e-02   |dB(Y) - dC(Y)/2| = 7.36e-06   defect =  6.842e-15
+               Phi(X) at the ends: 0.0e+00, 0.0e+00
+inversion: |Phi(X_k) - Z|_sup = 1.1102230246251565e-16

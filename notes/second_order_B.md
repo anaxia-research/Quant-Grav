@@ -53,3 +53,12 @@ of the energy of the wave). Logs: `scripts/logs/second_order_*.log`.
 
 Next: step 3, reading these harmonic-gauge components as radiative data of the upper chart (area gauge, quadratic
 chart corrections), and step 4, the one-particle and Hilbert-Schmidt norms.
+
+## Curvature of the tail (scripts/second_order/curvature.py)
+
+Where h1 has died out, the second-order curvature is gauge invariant up to first-order terms. After the pulse
+the curvature of h2 falls by a factor of about 330 while h2 only halves, to the level of the first-order
+remainder: the persistent tail is, within accuracy, curvature free (a change of coordinates, plus possibly a
+memory offset). The open point is whether a memory offset survives into the radiative data; if it persists to
+the upper tip its one-particle norm diverges logarithmically in the infrared. Log:
+`scripts/logs/second_order_curvature_out.log`.

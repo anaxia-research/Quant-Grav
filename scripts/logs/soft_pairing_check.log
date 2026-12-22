@@ -1,0 +1,10 @@
+(a) Cartan sector, d = 3, amplitude ~ 2.5:
+    Pi =  1.155e-12   (scale |X|^2 = 1.83)
+    Pi = -1.730e-12   (scale |X|^2 = 1.83)
+    Pi =  8.123e-12   (scale |X|^2 = 1.83)
+(b) general polarization, d = 3: line integral, cone (Stokes), leading term
+    line 7.106735e-02   cone 7.106457e-02   leading kappa^2 term 6.325121e-02
+(c) d = 2: exact weighted area for a circle of radius rho centred at c
+    rho = 0.3, c = 0.0: line integral -0.28845   -kappa^2 * weighted area -0.28838   plain area term -0.28274
+    rho = 0.8, c = 0.5: line integral -2.59569   -kappa^2 * weighted area -2.59503   plain area term -2.01062
+    rho = 1.2, c = 0.9: line integral -8.99245   -kappa^2 * weighted area -8.98980   plain area term -4.52389

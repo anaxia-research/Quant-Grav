@@ -1,0 +1,43 @@
+# The second-order scattering B: status
+
+The finiteness test of the paper at second order (Proposition "Second order under refinement" and its
+corollary on classical scattering) needs one object: the second-order classical scattering
+
+    B(u, w) = (1/2) d^2 Phi_0 (u, w),
+
+the quadratic part of the map from the radiation on the lower boundary of the diamond to the data on
+the upper boundary. Condition (b) for n = 1 asks that B(u, w) have finite one-particle norm; for n = 2
+that the pair-creating part of Z -> B(u, Z) be Hilbert-Schmidt (Shale's condition at first order).
+B has not been computed. This note records how far the reduction goes.
+
+## Polarized axisymmetric reduction (D = 4)
+
+With a hypersurface-orthogonal axial Killing field,
+
+    g = e^{2U} dphi^2 + e^{-2U} h_ab dx^a dx^b,    R_ab(h) = 2 d_a U d_b U,    box_h U = 0.
+
+Flat space is U_0 = log rho, h_0 = rho^2 (-dt^2 + drho^2 + dz^2). Writing U = log rho + u, h = h_0 + k,
+the linearized equation for k is
+
+    dR_ab[k] = (2/rho) (delta_a^rho d_b u + d_a u delta_b^rho),
+
+which is not zero. So the quotient metric responds already at first order in u, and the second-order
+field u_2 is sourced by terms k d u. The expectation that the polarized sector is linear at second
+order (true for cylindrical Einstein-Rosen waves, where the orbit area is a harmonic function) is
+false for axisymmetric data in a diamond: the singular background term log rho couples u to k.
+
+## What computing B requires
+
+1. Solve the first-order system (u, k) in the flat diamond from lower-cone data, with regularity on the
+   axis rho = 0 (u and k must combine into a smooth 4-metric there).
+2. Solve the second-order equation for u_2 with source quadratic in (u, k), with zero data on the lower
+   boundary, up to the upper cone and the upper cap.
+3. Read u_2 on the upper boundary in the area gauge and the upper chart; by the paper's Proposition on
+   the upper data this chart exists for radiation vanishing near the upper tip, not on a ball.
+4. Evaluate the conditions: the one-particle norm of B(u, w) and the Hilbert-Schmidt norm of the
+   pair-creating part of B(u, .), as sums over modular frequencies and angular momenta.
+
+Step 4 has a structural risk: any part of B(u, .) that acts by multiplication along each generator
+(local in the generator label, as the focusing along null generators is) is not Hilbert-Schmidt,
+because each of the infinitely many angular modes contributes the same amount. Whether such parts
+cancel between the lower and upper boundaries is the decisive question; it is not settled here.

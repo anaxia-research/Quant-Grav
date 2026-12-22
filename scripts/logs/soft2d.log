@@ -1,0 +1,3 @@
+h(r) = -(kappa**2*r**2*cosh(2*kappa*r) - kappa*r*sinh(2*kappa*r) + cosh(2*kappa*r)/2 - 1/2)/(kappa**2*r**4)
+series -kappa**2 - 4*kappa**4*r**2/9 + O(r**4)
+check rotation invariance 0

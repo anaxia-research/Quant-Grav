@@ -28,3 +28,19 @@ python3 -I twocone.py
 ```
 
 The logs in `logs/` were produced by these commands.
+
+## Versions 8 and 9 of the paper (`scripts/v8_v9/`)
+
+| Script | Paper (v9 numbering) | What it does | Log |
+|---|---|---|---|
+| `soft_pairing_check.py`, `soft2d.py` | Theorem 10.13 | soft pairing from the exact metric: vanishes on the Cartan sector (< 1e-11), line integral equals the cone integral (Stokes), and in d = 2 equals -kappa^2 times the area weighted by n(kappa r) (symbolic and numeric) | `logs/soft_pairing_check.log`, `logs/soft2d.log` |
+| `corner_defect_check.py` | Theorem 10.37 | open chart with a corner defect: the defect identity to 11 digits, its decay as the corner layer thins, inversion by the contraction of the proof | `logs/corner_defect_check.log` |
+| `schwarzschild_diamonds.py` | Proposition 10.62 | inward null fronts of spheres in the Schwarzschild exterior: caustic times, embedding and nesting of the fronts, tidal size of the diamonds (up to 0.86) | `logs/schwarzschild_diamonds.log` |
+
+```
+python3 -I v8_v9/soft_pairing_check.py
+python3 -I v8_v9/soft2d.py
+python3 -I v8_v9/corner_defect_check.py
+python3 -I v8_v9/corner_defect_check.py near
+python3 -I v8_v9/schwarzschild_diamonds.py
+```

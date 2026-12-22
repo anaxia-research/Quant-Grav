@@ -100,6 +100,26 @@ clock flow near the corner, the Killing description of the clock and the two con
 | `JT` | `jt_orthogonal`, `jt_normalized`, `jt_orthonormal` | `∫₀¹ e^{2πi(n-m)s} ds = δₙₘ` |
 | `Weyl` | `one_sub_exp_neg_le`, `coherent_weyl_error`, `area_correction_tendsto` | coherent state error `‖e^{iℓ}e^{-x} - e^{iℓ}‖ ≤ x`; `e^{ħc/4} → 1` |
 
+## Versions 8 and 9 of the paper
+
+Proved in the paper (not formalized here), with numerical checks in `scripts/v8_v9/`:
+
+* **Soft pairing to all orders** (Theorem 10.13): the soft pairing that forces a Darboux chart to the corner is the
+  integral of an explicit two form over the cone swept by the polarization; it vanishes on the Cartan sector at every
+  order in `G`, and in `D = 4` it is `-κ²` times the enclosed area weighted by `n(κ|x|) ≥ 1`.
+* **Open chart with a corner defect** (Lemma 10.36, Theorem 10.37, Corollary 10.38): a chart onto a ball of radiative
+  data up to a defect of rank `N` per corner point that vanishes as the corner layer thins; an exact chart onto an open
+  set after one corner variable is adjoined.
+* **Upper data** (Proposition 10.40): the same charts for the radiation on the upper cone; near the upper tip the
+  radius shrinks to zero.
+* **Rough data** (Proposition 10.44): every ball in the chart's norm contains radiation of infinite focusing, so the
+  reach of the development must be posed at the level of curvature in `L²`.
+* **Static diamonds of large curvature** (Proposition 10.62, computer check): Schwarzschild diamonds with tidal field
+  of order one have classical evolutions between the cones.
+
+Still open: an exact chart onto a ball, the reach on a ball of the right norm, and the second-order scattering `B`
+needed for the finiteness test at second order; see `notes/second_order_B.md`.
+
 ## Numerical scripts
 
 `scripts/` contains Python scripts for numerical checks of the closed formulas (Python 3 with

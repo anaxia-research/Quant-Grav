@@ -1,0 +1,14 @@
+first order: X at the cap end -1.0845e-01, peak 4.0605e+00
+   continued at the cap value over L =   0:  norm^2 = 3.6137e+01
+   continued at the cap value over L =   2:  norm^2 = 3.6789e+01
+   continued at the cap value over L =   8:  norm^2 = 3.7033e+01
+   continued at the cap value over L =  32:  norm^2 = 3.7130e+01
+   continued at the cap value over L = 128:  norm^2 = 3.7175e+01
+   predicted growth per factor 4 in L: f_end^2 log 4 / pi = 5.1904e-03
+second order: X at the cap end -7.3616e+02, peak 7.3616e+02
+   continued at the cap value over L =   0:  norm^2 = 1.3776e+05
+   continued at the cap value over L =   2:  norm^2 = 3.6349e+05
+   continued at the cap value over L =   8:  norm^2 = 5.3416e+05
+   continued at the cap value over L =  32:  norm^2 = 6.8339e+05
+   continued at the cap value over L = 128:  norm^2 = 7.7304e+05
+   predicted growth per factor 4 in L: f_end^2 log 4 / pi = 2.3914e+05

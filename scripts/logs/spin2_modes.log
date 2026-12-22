@@ -1,0 +1,5 @@
+Weyl symmetries of W: trace 9.99e-16  pair 0.0  Bianchi 6.66e-16
+l =  2: |d2 h| ~ 7.16e+03;  |box psi| 2.5e-13  |R1[h]| 1.3e-09  |div h| 3.6e-11  |tr h| 1.4e-14  |h - h^T| 2.3e-12
+l =  5: |d2 h| ~ 1.57e+07;  |box psi| 3.1e-10  |R1[h]| 2.2e-06  |div h| 2.6e-08  |tr h| 1.8e-12  |h - h^T| 1.6e-09
+(l = 10, 16 not reached: nested automatic differentiation of chi_{w l} grows exponentially in cost with l.)
+Relative to the scale of the second derivatives, R1 ~ 1e-13 at l = 2 and l = 5: exact solutions to rounding.

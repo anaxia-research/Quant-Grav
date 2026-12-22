@@ -121,3 +121,12 @@ model amplitudes are well defined (grid independent). HS^2 = sum_L (2L+1) I_L (`
 The dimensionless coupling converges; the coupling with gravity's conformal weight grows as e^{2 rho_c}, i.e. as
 A/delta^2 with delta ~ 2R e^{-rho_c} the distance of the regulator from the corner: an area-law quadratic
 divergence that a corner counterterm cannot absorb (Prop. 10.62). The gravitational spin-2 computation is not done.
+
+## Toward the gravitational test: spin-2 modes (milestone 1)
+
+`scripts/spin2/`: exact linearized-gravity solutions of arbitrary angular momentum in harmonic gauge,
+h = W d d psi (gravitational Hertz potential; W a constant Weyl-type tensor, psi the conformal image of an exact
+modular scalar mode). Verified to rounding (relative 1e-14 to 1e-17) at l = 2, 5, 10, 50, 200.
+Remaining for milestone 1: modular-frequency projection on the cone data; separation of l-2, l, l+2.
+Then milestone 2: the cubic Einstein vertex between the background wave and these modes (the source code of
+`scripts/second_order/source2.py` applies), and milestone 3: the regulated pair-creation sum for gravity.

@@ -9,9 +9,14 @@ from spin2_modes import weyl_tensor, conformal_coords, ETA
 
 def make_chi(w, l, rmax=14.0, n=140001):
     V = lambda r: l * (l + 1) / np.sinh(r)**2
-    r0 = max(1e-3, float(np.arcsinh(np.sqrt(l * (l + 1)) / (w * 60.0))))
+    # Regular start.  Near 0, chi = rho^(l+1)(1 + a rho^2 + b rho^4 + ...); 1/sinh^2 = 1/rho^2 - 1/3 + rho^2/15 - ...
+    # (A WKB start chi'/chi = sqrt(V - w^2) admixes the singular solution rho^-l; that was the error of the first version.)
+    r0 = max(5e-3, min(0.1, 5e-4 * l)); L2 = l * (l + 1); q0 = -L2 / 3 - w * w; q2 = L2 / 15
+    ca = q0 / (4 * l + 6); cb = (q0 * ca + q2) / (8 * l + 20)
+    F0 = 1 + ca * r0**2 + cb * r0**4; F1 = 2 * ca * r0 + 4 * cb * r0**3
+    dlog0 = (l + 1) / r0 + F1 / F0
     grid = np.linspace(r0, rmax, n)
-    c = np.zeros(n); cp = np.zeros(n); y = np.array([1.0, np.sqrt(V(r0) - w * w)]); logs = np.zeros(n)
+    c = np.zeros(n); cp = np.zeros(n); y = np.array([1.0, dlog0]); logs = np.zeros(n)
     f = lambda r, y: [y[1], (V(r) - w * w) * y[0]]
     step = 2000; L = 0.0
     for k in range(0, n - 1, step):

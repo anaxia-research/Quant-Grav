@@ -1,0 +1,12 @@
+Hostile referee pass, version 19
+- Error found in v17-v18 supplementary code: WKB start of the radial equation admixes rho^-l. Confirmed as the cause
+  of the rho^-7 curvature growth at l = 2: it disappears with the regular start and is absent in the closed form.
+- Effect on published tables: recomputed; changes only at rounding or interpolation level. Conclusions stand.
+- v18 misstatement corrected: leakage outside l-2..l+2 is up to 3e-7 (l = 2, rho = 2.6), not 1e-8.
+  Its attribution to interpolation is plausible but not separately demonstrated; the text says "we attribute".
+- v18 overclaim removed: "complete" family. Completeness is not proved.
+- Regularity at the centre: checked for l = 2 only, down to rho = 0.032, along one ray. Evidence, not a proof.
+- Seven-exponential structure remains a numerical observation; Lemma 10.69 is proved.
+- Metric reconstruction: fails its own test (relative errors 0.2 to 12). The paper says it is not done.
+- Bibliography: no references added or changed in this version; not re-verified in this pass.
+Overall: correct as now stated. Gravitational vertex and UV question open; full quantization not established.
